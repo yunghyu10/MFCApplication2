@@ -1,0 +1,3230 @@
+﻿  pch.cpp
+  CBLEScanner.cpp
+  CSQLiteManager.cpp
+  MFCApplication2.cpp
+  MFCApplication2Dlg.cpp
+  SQLite.cpp
+  코드를 생성하고 있습니다...
+  sqlite3.c
+D:\Project\TheOneEco\MFCApplication2\sqlite3.c(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  Pass 1을 시작하고 있습니다.
+  /DEFAULTLIB:mfc140ud.lib을(를) 처리했습니다.
+  /DEFAULTLIB:mfcs140ud.lib을(를) 처리했습니다.
+  /DEFAULTLIB:msvcrtd.lib을(를) 처리했습니다.
+  /DEFAULTLIB:kernel32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:user32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:gdi32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:msimg32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:comdlg32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:winspool.lib을(를) 처리했습니다.
+  /DEFAULTLIB:advapi32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:shell32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:comctl32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:shlwapi.lib을(를) 처리했습니다.
+  /DEFAULTLIB:uxtheme.lib을(를) 처리했습니다.
+  /DEFAULTLIB:windowscodecs.lib을(를) 처리했습니다.
+  /DEFAULTLIB:uuid.lib을(를) 처리했습니다.
+  /DEFAULTLIB:atls.lib을(를) 처리했습니다.
+  /DEFAULTLIB:ole32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:oleaut32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:oledlg.lib을(를) 처리했습니다.
+  /DEFAULTLIB:urlmon.lib을(를) 처리했습니다.
+  /DEFAULTLIB:gdiplus.lib을(를) 처리했습니다.
+  /DEFAULTLIB:comsuppwd.lib을(를) 처리했습니다.
+  /DEFAULTLIB:msvcprtd을(를) 처리했습니다.
+  /DEFAULTLIB:OLDNAMES을(를) 처리했습니다.
+  라이브러리를 검색하고 있습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+        __imp_GetLastError을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_SetLastError을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetLocalTime을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_WideCharToMultiByte을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_MultiByteToWideChar을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_DecodePointer을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_HeapDestroy을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_HeapAlloc을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_HeapReAlloc을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_HeapFree을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_HeapSize을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetProcessHeap을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_EnterCriticalSection을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_LeaveCriticalSection을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_InitializeCriticalSectionEx을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_DeleteCriticalSection을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_CreateFileA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_CreateFileW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_DeleteFileA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_DeleteFileW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_FlushFileBuffers을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetDiskFreeSpaceA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetDiskFreeSpaceW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetFileAttributesA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetFileAttributesW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetFileAttributesExW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetFileSize을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetFullPathNameW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetFullPathNameA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_LockFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_LockFileEx을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_ReadFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_SetEndOfFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_SetFilePointer을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_UnlockFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_UnlockFileEx을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_WriteFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetTempPathW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_AreFileApisANSI을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetTempPathA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_CloseHandle을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_QueryPerformanceCounter을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_InitializeCriticalSection을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_Sleep을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetCurrentProcessId을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetSystemInfo을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetSystemTime을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetSystemTimeAsFileTime을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetTickCount을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetVersionExW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_CreateFileMappingW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_MapViewOfFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_UnmapViewOfFile을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_FreeLibrary을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetProcAddress을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_LoadLibraryA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_LoadLibraryW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_LocalFree을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_FormatMessageA을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_FormatMessageW을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_KERNEL32을(를) 찾았습니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __NULL_IMPORT_DESCRIPTOR을(를) 찾았습니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        KERNEL32_NULL_THUNK_DATA을(를) 찾았습니다.
+          kernel32.lib(KERNEL32.dll)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+        "void * __cdecl operator new(unsigned __int64)" (??2@YAPEAX_K@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "void __cdecl operator delete(void *)" (??3@YAXPEAX@Z)을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "void __cdecl AfxThrowMemoryException(void)" (?AfxThrowMemoryException@@YAXXZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "void __cdecl AfxThrowOleException(long)" (?AfxThrowOleException@@YAXJ@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CSimpleStringT<char,1>::operator char const *(void)const " (__imp_??B?$CSimpleStringT@D$00@ATL@@QEBAPEBDXZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >(void)" (__imp_??0?$CStringT@DV?$StrTraitMFC_DLL@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@QEAA@XZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >(char const *)" (__imp_??0?$CStringT@DV?$StrTraitMFC_DLL@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@QEAA@PEBD@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >::~CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >(void)" (__imp_??1?$CStringT@DV?$StrTraitMFC_DLL@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@QEAA@XZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: class ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > > & __cdecl ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >::operator=(class ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > > const &)" (__imp_??4?$CStringT@DV?$StrTraitMFC_DLL@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@QEAAAEAV01@AEBV01@@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: class ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > > & __cdecl ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >::operator+=(class ATL::CSimpleStringT<char,1> const &)" (__imp_??Y?$CStringT@DV?$StrTraitMFC_DLL@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@QEAAAEAV01@AEBV?$CSimpleStringT@D$00@1@@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: void __cdecl ATL::CStringT<char,class StrTraitMFC_DLL<char,class ATL::ChTraitsCRT<char> > >::Format(char const *,...)" (__imp_?Format@?$CStringT@DV?$StrTraitMFC_DLL@DV?$ChTraitsCRT@D@ATL@@@@@ATL@@QEAAXPEBDZZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CSimpleStringT<wchar_t,1>::operator wchar_t const *(void)const " (__imp_??B?$CSimpleStringT@_W$00@ATL@@QEBAPEB_WXZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: wchar_t * __cdecl ATL::CSimpleStringT<wchar_t,1>::GetBufferSetLength(int)" (__imp_?GetBufferSetLength@?$CSimpleStringT@_W$00@ATL@@QEAAPEA_WH@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: int __cdecl ATL::CSimpleStringT<wchar_t,1>::GetLength(void)const " (__imp_?GetLength@?$CSimpleStringT@_W$00@ATL@@QEBAHXZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: void __cdecl ATL::CSimpleStringT<wchar_t,1>::ReleaseBuffer(int)" (__imp_?ReleaseBuffer@?$CSimpleStringT@_W$00@ATL@@QEAAXH@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >(void)" (__imp_??0?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@QEAA@XZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >(class ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > > const &)" (__imp_??0?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@QEAA@AEBV01@@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >(wchar_t const *)" (__imp_??0?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@QEAA@PEB_W@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >::~CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >(void)" (__imp_??1?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@QEAA@XZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: int __cdecl ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > >::LoadStringW(unsigned int)" (__imp_?LoadStringW@?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@QEAAHI@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: void __cdecl CWinApp::OnHelp(void)" (?OnHelp@CWinApp@@IEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: static struct AFX_MSGMAP const * __cdecl CWinApp::GetThisMessageMap(void)" (?GetThisMessageMap@CWinApp@@KAPEBUAFX_MSGMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: static void __cdecl CObject::operator delete(void *)" (??3CObject@@SAXPEAX@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: static void * __cdecl CObject::operator new(unsigned __int64,char const *,int)" (??2CObject@@SAPEAX_KPEBDH@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: static void __cdecl CObject::operator delete(void *,char const *,int)" (??3CObject@@SAXPEAXPEBDH@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CObject::Serialize(class CArchive &)" (?Serialize@CObject@@UEAAXAEAVCArchive@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __cdecl CBrush::~CBrush(void)" (??1CBrush@@UEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CCmdTarget::OnCmdMsg(unsigned int,int,void *,struct AFX_CMDHANDLERINFO *)" (?OnCmdMsg@CCmdTarget@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CCmdTarget::OnFinalRelease(void)" (?OnFinalRelease@CCmdTarget@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CCmdTarget::IsInvokeAllowed(long)" (?IsInvokeAllowed@CCmdTarget@@UEAAHJ@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CCmdTarget::GetDispatchIID(struct _GUID *)" (?GetDispatchIID@CCmdTarget@@UEAAHPEAU_GUID@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual unsigned int __cdecl CCmdTarget::GetTypeInfoCount(void)" (?GetTypeInfoCount@CCmdTarget@@UEAAIXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CTypeLibCache * __cdecl CCmdTarget::GetTypeLibCache(void)" (?GetTypeLibCache@CCmdTarget@@UEAAPEAVCTypeLibCache@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CCmdTarget::GetTypeLib(unsigned long,struct ITypeLib * *)" (?GetTypeLib@CCmdTarget@@UEAAJKPEAPEAUITypeLib@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct AFX_OLECMDMAP const * __cdecl CCmdTarget::GetCommandMap(void)const " (?GetCommandMap@CCmdTarget@@MEBAPEBUAFX_OLECMDMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct AFX_DISPMAP const * __cdecl CCmdTarget::GetDispatchMap(void)const " (?GetDispatchMap@CCmdTarget@@MEBAPEBUAFX_DISPMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct AFX_CONNECTIONMAP const * __cdecl CCmdTarget::GetConnectionMap(void)const " (?GetConnectionMap@CCmdTarget@@MEBAPEBUAFX_CONNECTIONMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct AFX_INTERFACEMAP const * __cdecl CCmdTarget::GetInterfaceMap(void)const " (?GetInterfaceMap@CCmdTarget@@MEBAPEBUAFX_INTERFACEMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct AFX_EVENTSINKMAP const * __cdecl CCmdTarget::GetEventSinkMap(void)const " (?GetEventSinkMap@CCmdTarget@@MEBAPEBUAFX_EVENTSINKMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CCmdTarget::OnCreateAggregates(void)" (?OnCreateAggregates@CCmdTarget@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual struct IUnknown * __cdecl CCmdTarget::GetInterfaceHook(void const *)" (?GetInterfaceHook@CCmdTarget@@UEAAPEAUIUnknown@@PEBX@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CCmdTarget::GetExtraConnectionPoints(class CPtrArray *)" (?GetExtraConnectionPoints@CCmdTarget@@MEAAHPEAVCPtrArray@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct IConnectionPoint * __cdecl CCmdTarget::GetConnectionHook(struct _GUID const &)" (?GetConnectionHook@CCmdTarget@@MEAAPEAUIConnectionPoint@@AEBU_GUID@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __int64 __cdecl CDialog::DoModal(void)" (?DoModal@CDialog@@UEAA_JXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __cdecl CDialog::~CDialog(void)" (??1CDialog@@UEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinThread::PreTranslateMessage(struct tagMSG *)" (?PreTranslateMessage@CWinThread@@UEAAHPEAUtagMSG@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinThread::PumpMessage(void)" (?PumpMessage@CWinThread@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinThread::IsIdleMessage(struct tagMSG *)" (?IsIdleMessage@CWinThread@@UEAAHPEAUtagMSG@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinThread::ProcessMessageFilter(int,struct tagMSG *)" (?ProcessMessageFilter@CWinThread@@UEAAHHPEAUtagMSG@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CWnd * __cdecl CWinThread::GetMainWnd(void)" (?GetMainWnd@CWinThread@@UEAAPEAVCWnd@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinThread::Delete(void)" (?Delete@CWinThread@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual struct CRuntimeClass * __cdecl CWinApp::GetRuntimeClass(void)const " (?GetRuntimeClass@CWinApp@@UEBAPEAUCRuntimeClass@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: __cdecl CWinApp::CWinApp(wchar_t const *)" (??0CWinApp@@QEAA@PEB_W@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: void __cdecl CWinApp::SetRegistryKey(wchar_t const *)" (?SetRegistryKey@CWinApp@@IEAAXPEB_W@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual unsigned int __cdecl CWinApp::GetProfileIntW(wchar_t const *,wchar_t const *,int)" (?GetProfileIntW@CWinApp@@UEAAIPEB_W0H@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::WriteProfileInt(wchar_t const *,wchar_t const *,int)" (?WriteProfileInt@CWinApp@@UEAAHPEB_W0H@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > > __cdecl CWinApp::GetProfileStringW(wchar_t const *,wchar_t const *,wchar_t const *)" (?GetProfileStringW@CWinApp@@UEAA?AV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@PEB_W00@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::WriteProfileStringW(wchar_t const *,wchar_t const *,wchar_t const *)" (?WriteProfileStringW@CWinApp@@UEAAHPEB_W00@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::GetProfileBinary(wchar_t const *,wchar_t const *,unsigned char * *,unsigned int *)" (?GetProfileBinary@CWinApp@@UEAAHPEB_W0PEAPEAEPEAI@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::WriteProfileBinary(wchar_t const *,wchar_t const *,unsigned char *,unsigned int)" (?WriteProfileBinary@CWinApp@@UEAAHPEB_W0PEAEI@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::InitLibId(void)" (?InitLibId@CWinApp@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::Register(void)" (?Register@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::Unregister(void)" (?Unregister@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CDocument * __cdecl CWinApp::OpenDocumentFile(wchar_t const *)" (?OpenDocumentFile@CWinApp@@UEAAPEAVCDocument@@PEB_W@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CDocument * __cdecl CWinApp::OpenDocumentFile(wchar_t const *,int)" (?OpenDocumentFile@CWinApp@@UEAAPEAVCDocument@@PEB_WH@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::AddToRecentFileList(wchar_t const *)" (?AddToRecentFileList@CWinApp@@UEAAXPEB_W@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::InitApplication(void)" (?InitApplication@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::SaveAllModified(void)" (?SaveAllModified@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::DoMessageBox(wchar_t const *,unsigned int,unsigned int)" (?DoMessageBox@CWinApp@@UEAAHPEB_WII@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::DoWaitCursor(int)" (?DoWaitCursor@CWinApp@@UEAAXH@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::OnDDECommand(wchar_t *)" (?OnDDECommand@CWinApp@@UEAAHPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::WinHelpW(unsigned __int64,unsigned int)" (?WinHelpW@CWinApp@@UEAAX_KI@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::HtmlHelpW(unsigned __int64,unsigned int)" (?HtmlHelpW@CWinApp@@UEAAX_KI@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::WinHelpInternal(unsigned __int64,unsigned int)" (?WinHelpInternal@CWinApp@@UEAAX_KI@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWinApp::RegisterWithRestartManager(int,class ATL::CStringT<wchar_t,class StrTraitMFC_DLL<wchar_t,class ATL::ChTraitsCRT<wchar_t> > > const &)" (?RegisterWithRestartManager@CWinApp@@UEAAJHAEBV?$CStringT@_WV?$StrTraitMFC_DLL@_WV?$ChTraitsCRT@_W@ATL@@@@@ATL@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWinApp::RegisterWithRestartManager(wchar_t const *,unsigned long,unsigned long (__cdecl*)(void *),void *,unsigned long,unsigned long)" (?RegisterWithRestartManager@CWinApp@@UEAAJPEB_WKP6AKPEAX@Z1KK@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual unsigned long __cdecl CWinApp::ApplicationRecoveryCallback(void *)" (?ApplicationRecoveryCallback@CWinApp@@UEAAKPEAX@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CDataRecoveryHandler * __cdecl CWinApp::GetDataRecoveryHandler(void)" (?GetDataRecoveryHandler@CWinApp@@UEAAPEAVCDataRecoveryHandler@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::IsTaskbarInteractionEnabled(void)" (?IsTaskbarInteractionEnabled@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::InitInstance(void)" (?InitInstance@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::ExitInstance(void)" (?ExitInstance@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::RestartInstance(void)" (?RestartInstance@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::Run(void)" (?Run@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::OnIdle(long)" (?OnIdle@CWinApp@@UEAAHJ@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __int64 __cdecl CWinApp::ProcessWndProcException(class CException *,struct tagMSG const *)" (?ProcessWndProcException@CWinApp@@UEAA_JPEAVCException@@PEBUtagMSG@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual struct HINSTANCE__ * __cdecl CWinApp::LoadAppLangResourceDLL(void)" (?LoadAppLangResourceDLL@CWinApp@@UEAAPEAUHINSTANCE__@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __cdecl CWinApp::~CWinApp(void)" (??1CWinApp@@UEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::AssertValid(void)const " (?AssertValid@CWinApp@@UEBAXXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWinApp::Dump(class CDumpContext &)const " (?Dump@CWinApp@@UEBAXAEAVCDumpContext@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWinApp::LoadSysPolicies(void)" (?LoadSysPolicies@CWinApp@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "void __cdecl AfxEnableControlContainer(class COccManager *)" (?AfxEnableControlContainer@@YAXPEAVCOccManager@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __cdecl CListCtrl::~CListCtrl(void)" (??1CListCtrl@@UEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: static void __cdecl CMFCVisualManager::SetDefaultManager(struct CRuntimeClass *)" (?SetDefaultManager@CMFCVisualManager@@SAXPEAUCRuntimeClass@@@Z)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual __cdecl CDialogImpl::~CDialogImpl(void)" (??1CDialogImpl@@MEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: __cdecl CShellManager::CShellManager(void)" (??0CShellManager@@QEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: static struct CRuntimeClass * __cdecl CMFCVisualManagerWindows::GetThisClass(void)" (?GetThisClass@CMFCVisualManagerWindows@@SAPEAUCRuntimeClass@@XZ)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) class ATL::CTraceCategory traceAppMsg" (__imp_?traceAppMsg@@3VCTraceCategory@ATL@@A)을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: static struct AFX_MSGMAP const * __cdecl CDialogEx::GetThisMessageMap(void)" (?GetThisMessageMap@CDialogEx@@KAPEBUAFX_MSGMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: bool __cdecl ATL::CSimpleStringT<wchar_t,1>::IsEmpty(void)const " (__imp_?IsEmpty@?$CSimpleStringT@_W$00@ATL@@QEBA_NXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: struct HDC__ * __cdecl CDC::GetSafeHdc(void)const " (?GetSafeHdc@CDC@@QEBAPEAUHDC__@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: int __cdecl CDC::DrawIcon(int,int,struct HICON__ *)" (?DrawIcon@CDC@@QEAAHHHPEAUHICON__@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: __cdecl CPaintDC::CPaintDC(class CWnd *)" (??0CPaintDC@@QEAA@PEAVCWnd@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __cdecl CPaintDC::~CPaintDC(void)" (??1CPaintDC@@UEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: int __cdecl CMenu::AppendMenuW(unsigned int,unsigned __int64,wchar_t const *)" (?AppendMenuW@CMenu@@QEAAHI_KPEB_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::PreSubclassWindow(void)" (?PreSubclassWindow@CWnd@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::Create(wchar_t const *,wchar_t const *,unsigned long,struct tagRECT const &,class CWnd *,unsigned int,struct CCreateContext *)" (?Create@CWnd@@UEAAHPEB_W0KAEBUtagRECT@@PEAV1@IPEAUCCreateContext@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::CreateEx(unsigned long,wchar_t const *,wchar_t const *,unsigned long,int,int,int,int,struct HWND__ *,struct HMENU__ *,void *)" (?CreateEx@CWnd@@UEAAHKPEB_W0KHHHHPEAUHWND__@@PEAUHMENU__@@PEAX@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::CreateEx(unsigned long,wchar_t const *,wchar_t const *,unsigned long,struct tagRECT const &,class CWnd *,unsigned int,void *)" (?CreateEx@CWnd@@UEAAHKPEB_W0KAEBUtagRECT@@PEAV1@IPEAX@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::DestroyWindow(void)" (?DestroyWindow@CWnd@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::PreCreateWindow(struct tagCREATESTRUCTW &)" (?PreCreateWindow@CWnd@@UEAAHAEAUtagCREATESTRUCTW@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::CalcWindowRect(struct tagRECT *,unsigned int)" (?CalcWindowRect@CWnd@@UEAAXPEAUtagRECT@@I@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: __int64 __cdecl CWnd::SendMessageW(unsigned int,unsigned __int64,__int64)const " (?SendMessageW@CWnd@@QEBA_JI_K_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CMenu * __cdecl CWnd::GetMenu(void)const " (?GetMenu@CWnd@@UEBAPEAVCMenu@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::SetMenu(class CMenu *)" (?SetMenu@CWnd@@UEAAHPEAVCMenu@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: class CMenu * __cdecl CWnd::GetSystemMenu(int)const " (?GetSystemMenu@CWnd@@QEBAPEAVCMenu@@H@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: int __cdecl CWnd::IsIconic(void)const " (?IsIconic@CWnd@@QEBAHXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: void __cdecl CWnd::GetClientRect(struct tagRECT *)const " (?GetClientRect@CWnd@@QEBAXPEAUtagRECT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual __int64 __cdecl CWnd::OnToolHitTest(class CPoint,struct tagTOOLINFOW *)const " (?OnToolHitTest@CWnd@@UEBA_JVCPoint@@PEAUtagTOOLINFOW@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual class CScrollBar * __cdecl CWnd::GetScrollBarCtrl(int)const " (?GetScrollBarCtrl@CWnd@@UEBAPEAVCScrollBar@@H@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: struct HICON__ * __cdecl CWnd::SetIcon(struct HICON__ *,int)" (?SetIcon@CWnd@@QEAAPEAUHICON__@@PEAU2@H@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::WinHelpW(unsigned __int64,unsigned int)" (?WinHelpW@CWnd@@UEAAX_KI@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::HtmlHelpW(unsigned __int64,unsigned int)" (?HtmlHelpW@CWnd@@UEAAX_KI@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::WinHelpInternal(unsigned __int64,unsigned int)" (?WinHelpInternal@CWnd@@UEAAX_KI@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::ContinueModal(void)" (?ContinueModal@CWnd@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::EndModalLoop(int)" (?EndModalLoop@CWnd@@UEAAXH@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::OnDrawIconicThumbnailOrLivePreview(class CDC &,class CRect,class CSize,int,int &)" (?OnDrawIconicThumbnailOrLivePreview@CWnd@@UEAAXAEAVCDC@@VCRect@@VCSize@@HAEAH@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct AFX_INTERFACEMAP const * __cdecl CWnd::GetInterfaceMap(void)const " (?GetInterfaceMap@CWnd@@MEBAPEBUAFX_INTERFACEMAP@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::EnsureStdObj(void)" (?EnsureStdObj@CWnd@@UEAAJXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accParent(struct IDispatch * *)" (?get_accParent@CWnd@@UEAAJPEAPEAUIDispatch@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accChildCount(long *)" (?get_accChildCount@CWnd@@UEAAJPEAJ@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accChild(struct tagVARIANT,struct IDispatch * *)" (?get_accChild@CWnd@@UEAAJUtagVARIANT@@PEAPEAUIDispatch@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accName(struct tagVARIANT,wchar_t * *)" (?get_accName@CWnd@@UEAAJUtagVARIANT@@PEAPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accValue(struct tagVARIANT,wchar_t * *)" (?get_accValue@CWnd@@UEAAJUtagVARIANT@@PEAPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accDescription(struct tagVARIANT,wchar_t * *)" (?get_accDescription@CWnd@@UEAAJUtagVARIANT@@PEAPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accRole(struct tagVARIANT,struct tagVARIANT *)" (?get_accRole@CWnd@@UEAAJUtagVARIANT@@PEAU2@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accState(struct tagVARIANT,struct tagVARIANT *)" (?get_accState@CWnd@@UEAAJUtagVARIANT@@PEAU2@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accHelp(struct tagVARIANT,wchar_t * *)" (?get_accHelp@CWnd@@UEAAJUtagVARIANT@@PEAPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accHelpTopic(wchar_t * *,struct tagVARIANT,long *)" (?get_accHelpTopic@CWnd@@UEAAJPEAPEA_WUtagVARIANT@@PEAJ@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accKeyboardShortcut(struct tagVARIANT,wchar_t * *)" (?get_accKeyboardShortcut@CWnd@@UEAAJUtagVARIANT@@PEAPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accFocus(struct tagVARIANT *)" (?get_accFocus@CWnd@@UEAAJPEAUtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accSelection(struct tagVARIANT *)" (?get_accSelection@CWnd@@UEAAJPEAUtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::get_accDefaultAction(struct tagVARIANT,wchar_t * *)" (?get_accDefaultAction@CWnd@@UEAAJUtagVARIANT@@PEAPEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::accSelect(long,struct tagVARIANT)" (?accSelect@CWnd@@UEAAJJUtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::accLocation(long *,long *,long *,long *,struct tagVARIANT)" (?accLocation@CWnd@@UEAAJPEAJ000UtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::accNavigate(long,struct tagVARIANT,struct tagVARIANT *)" (?accNavigate@CWnd@@UEAAJJUtagVARIANT@@PEAU2@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::accHitTest(long,long,struct tagVARIANT *)" (?accHitTest@CWnd@@UEAAJJJPEAUtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::accDoDefaultAction(struct tagVARIANT)" (?accDoDefaultAction@CWnd@@UEAAJUtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::put_accName(struct tagVARIANT,wchar_t *)" (?put_accName@CWnd@@UEAAJUtagVARIANT@@PEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::put_accValue(struct tagVARIANT,wchar_t *)" (?put_accValue@CWnd@@UEAAJUtagVARIANT@@PEA_W@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::SetProxy(struct IAccessibleProxy *)" (?SetProxy@CWnd@@UEAAJPEAUIAccessibleProxy@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual long __cdecl CWnd::CreateAccessibleProxy(unsigned __int64,__int64,__int64 *)" (?CreateAccessibleProxy@CWnd@@UEAAJ_K_JPEA_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnNotify(unsigned __int64,__int64,__int64 *)" (?OnNotify@CWnd@@MEAAH_K_JPEA_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: void __cdecl CWnd::OnSysCommand(unsigned int,__int64)" (?OnSysCommand@CWnd@@IEAAXI_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: void __cdecl CWnd::OnTimer(unsigned __int64)" (?OnTimer@CWnd@@IEAAX_K@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual __int64 (__cdecl** __cdecl CWnd::GetSuperWndProcAddr(void))(struct HWND__ *,unsigned int,unsigned __int64,__int64)" (?GetSuperWndProcAddr@CWnd@@MEAAPEAP6A_JPEAUHWND__@@I_K_J@ZXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl CWnd::DoDataExchange(class CDataExchange *)" (?DoDataExchange@CWnd@@MEAAXPEAVCDataExchange@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::BeginModalState(void)" (?BeginModalState@CWnd@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::EndModalState(void)" (?EndModalState@CWnd@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::OnAmbientProperty(class COleControlSite *,long,struct tagVARIANT *)" (?OnAmbientProperty@CWnd@@UEAAHPEAVCOleControlSite@@JPEAUtagVARIANT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual __int64 __cdecl CWnd::WindowProc(unsigned int,unsigned __int64,__int64)" (?WindowProc@CWnd@@MEAA_JI_K_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnWndMsg(unsigned int,unsigned __int64,__int64,__int64 *)" (?OnWndMsg@CWnd@@MEAAHI_K_JPEA_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual __int64 __cdecl CWnd::DefWindowProcW(unsigned int,unsigned __int64,__int64)" (?DefWindowProcW@CWnd@@MEAA_JI_K_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl CWnd::PostNcDestroy(void)" (?PostNcDestroy@CWnd@@MEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnChildNotify(unsigned int,unsigned __int64,__int64,__int64 *)" (?OnChildNotify@CWnd@@MEAAHI_K_JPEA_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnTouchInputs(unsigned int,struct tagTOUCHINPUT *)" (?OnTouchInputs@CWnd@@MEAAHIPEAUtagTOUCHINPUT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnTouchInput(class CPoint,int,int,struct tagTOUCHINPUT *)" (?OnTouchInput@CWnd@@MEAAHVCPoint@@HHPEAUtagTOUCHINPUT@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual unsigned long __cdecl CWnd::GetGestureStatus(class CPoint)" (?GetGestureStatus@CWnd@@MEAAKVCPoint@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnGestureZoom(class CPoint,long)" (?OnGestureZoom@CWnd@@MEAAHVCPoint@@J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnGesturePan(class CPoint,class CPoint)" (?OnGesturePan@CWnd@@MEAAHVCPoint@@0@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnGestureRotate(class CPoint,double)" (?OnGestureRotate@CWnd@@MEAAHVCPoint@@N@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnGestureTwoFingerTap(class CPoint)" (?OnGestureTwoFingerTap@CWnd@@MEAAHVCPoint@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::OnGesturePressAndTap(class CPoint,long)" (?OnGesturePressAndTap@CWnd@@MEAAHVCPoint@@J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl CWnd::ResizeDynamicLayout(void)" (?ResizeDynamicLayout@CWnd@@MEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CWnd::IsFrameWnd(void)const " (?IsFrameWnd@CWnd@@UEBAHXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CWnd::OnFinalRelease(void)" (?OnFinalRelease@CWnd@@UEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::CreateControlContainer(class COleControlContainer * *)" (?CreateControlContainer@CWnd@@MEAAHPEAPEAVCOleControlContainer@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CWnd::CreateControlSite(class COleControlContainer *,class COleControlSite * *,unsigned int,struct _GUID const &)" (?CreateControlSite@CWnd@@MEAAHPEAVCOleControlContainer@@PEAPEAVCOleControlSite@@IAEBU_GUID@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::Create(wchar_t const *,class CWnd *)" (?Create@CDialog@@UEAAHPEB_WPEAVCWnd@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::Create(unsigned int,class CWnd *)" (?Create@CDialog@@UEAAHIPEAVCWnd@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::CreateIndirect(struct DLGTEMPLATE const *,class CWnd *,void *)" (?CreateIndirect@CDialog@@UEAAHPEBUDLGTEMPLATE@@PEAVCWnd@@PEAX@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::CreateIndirect(void *,class CWnd *)" (?CreateIndirect@CDialog@@UEAAHPEAXPEAVCWnd@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::OnInitDialog(void)" (?OnInitDialog@CDialog@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CDialog::OnSetFont(class CFont *)" (?OnSetFont@CDialog@@UEAAXPEAVCFont@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl CDialog::OnOK(void)" (?OnOK@CDialog@@MEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl CDialog::OnCancel(void)" (?OnCancel@CDialog@@MEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CDialog::AssertValid(void)const " (?AssertValid@CDialog@@UEBAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl CDialog::Dump(class CDumpContext &)const " (?Dump@CDialog@@UEBAXAEAVCDumpContext@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::OnCmdMsg(unsigned int,int,void *,struct AFX_CMDHANDLERINFO *)" (?OnCmdMsg@CDialog@@UEAAHIHPEAXPEAUAFX_CMDHANDLERINFO@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialog::CheckAutoCenter(void)" (?CheckAutoCenter@CDialog@@UEAAHXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CDialog::SetOccDialogInfo(struct _AFX_OCC_DIALOG_INFO *)" (?SetOccDialogInfo@CDialog@@MEAAHPEAU_AFX_OCC_DIALOG_INFO@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual struct _AFX_OCC_DIALOG_INFO * __cdecl CDialog::GetOccDialogInfo(void)" (?GetOccDialogInfo@CDialog@@MEAAPEAU_AFX_OCC_DIALOG_INFO@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl CDialog::PreInitDialog(void)" (?PreInitDialog@CDialog@@MEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: void __cdecl CDialog::OnPaint(void)" (?OnPaint@CDialog@@IEAAXXZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "class CWinApp * __cdecl AfxGetApp(void)" (?AfxGetApp@@YAPEAVCWinApp@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: struct HICON__ * __cdecl CWinApp::LoadIconW(unsigned int)const " (?LoadIconW@CWinApp@@QEBAPEAUHICON__@@I@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: __cdecl CListCtrl::CListCtrl(void)" (??0CListCtrl@@QEAA@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual struct CRuntimeClass * __cdecl CDialogEx::GetRuntimeClass(void)const " (?GetRuntimeClass@CDialogEx@@UEBAPEAUCRuntimeClass@@XZ)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: __cdecl CDialogEx::CDialogEx(unsigned int,class CWnd *)" (??0CDialogEx@@QEAA@IPEAVCWnd@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "public: virtual int __cdecl CDialogEx::PreTranslateMessage(struct tagMSG *)" (?PreTranslateMessage@CDialogEx@@UEAAHPEAUtagMSG@@@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl CDialogEx::OnCommand(unsigned __int64,__int64)" (?OnCommand@CDialogEx@@MEAAH_K_J@Z)을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_mfc140ud을(를) 찾았습니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        mfc140ud_NULL_THUNK_DATA을(를) 찾았습니다.
+          mfc140ud.lib(mfc140ud.dll)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+        __afxForceEXCLUDE을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)을(를) 로드했습니다.
+  /DEFAULTLIB:wininet.lib을(를) 처리했습니다.
+  /DEFAULTLIB:ws2_32.lib을(를) 처리했습니다.
+  /DEFAULTLIB:mswsock.lib을(를) 처리했습니다.
+   /DISALLOWLIB:nafxcwd.lib을(를) 처리했습니다.
+   /DISALLOWLIB:nafxcw.lib을(를) 처리했습니다.
+   /DISALLOWLIB:uafxcwd.lib을(를) 처리했습니다.
+   /DISALLOWLIB:uafxcw.lib을(를) 처리했습니다.
+   /DISALLOWLIB:mfc140d.lib을(를) 처리했습니다.
+   /DISALLOWLIB:mfcs140d.lib을(를) 처리했습니다.
+   /DISALLOWLIB:mfc140.lib을(를) 처리했습니다.
+   /DISALLOWLIB:mfcs140.lib을(를) 처리했습니다.
+   /DISALLOWLIB:mfc140u.lib을(를) 처리했습니다.
+   /DISALLOWLIB:mfcs140u.lib을(를) 처리했습니다.
+        __afxForceSTDAFX을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+        wWinMainCRTStartup을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)을(를) 로드했습니다.
+        "void __cdecl operator delete(void *,unsigned __int64)" (??3@YAXPEAX_K@Z)을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(delete_scalar_size.obj)을(를) 로드했습니다.
+        "void * __cdecl operator new(unsigned __int64,struct std::nothrow_t const &)" (??2@YAPEAX_KAEBUnothrow_t@std@@@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          msvcrtd.lib(new_scalar_nothrow.obj)을(를) 로드했습니다.
+        _RTC_CheckStackVars을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(stack.obj)을(를) 로드했습니다.
+        _RTC_InitBase을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(init.obj)을(를) 로드했습니다.
+        __CheckForDebuggerJustMyCode을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(debugger_jmc.obj)을(를) 로드했습니다.
+        __GSHandlerCheck을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(gshandler.obj)을(를) 로드했습니다.
+        __GSHandlerCheck_EH4을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(gshandlereh4.obj)을(를) 로드했습니다.
+        __security_check_cookie을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(gshandler.obj)에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(amdsecgs.obj)을(를) 로드했습니다.
+        "struct std::nothrow_t const std::nothrow" (?nothrow@std@@3Unothrow_t@1@B)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          msvcrtd.lib(std_nothrow.obj)을(를) 로드했습니다.
+        "const type_info::`vftable'" (??_7type_info@@6B@)을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(std_type_info_static.obj)을(를) 로드했습니다.
+        __security_cookie을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(amdsecgs.obj)에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcrtd.lib(gs_cookie.obj)을(를) 로드했습니다.
+        _fltused을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          msvcrtd.lib(fltused.obj)을(를) 로드했습니다.
+        atexit을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(utility.obj)을(를) 로드했습니다.
+        _Init_thread_header을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          msvcrtd.lib(thread_safe_statics.obj)을(를) 로드했습니다.
+        _tls_index을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          msvcrtd.lib(thread_safe_statics.obj)에서 참조됩니다.
+          msvcrtd.lib(tlssup.obj)을(를) 로드했습니다.
+        __report_rangecheckfailure을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          msvcrtd.lib(gs_report.obj)을(를) 로드했습니다.
+        "void __cdecl `eh vector destructor iterator'(void *,unsigned __int64,unsigned __int64,void (__cdecl*)(void *))" (??_M@YAXPEAX_K1P6AX0@Z@Z)을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(ehvecdtr.obj)을(를) 로드했습니다.
+        "void __cdecl operator delete[](void *,unsigned __int64)" (??_V@YAXPEAX_K@Z)을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(delete_array_size.obj)을(를) 로드했습니다.
+        __GSHandlerCheck_SEH을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(gshandlerseh.obj)을(를) 로드했습니다.
+        __guard_dispatch_icall_fptr을(를) 찾았습니다.
+          msvcrtd.lib(ehvecdtr.obj)에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          msvcrtd.lib(guard_support.obj)을(를) 로드했습니다.
+        __security_init_cookie을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(gs_support.obj)을(를) 로드했습니다.
+        _matherr을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(matherr.obj)을(를) 로드했습니다.
+        _get_startup_argv_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          msvcrtd.lib(argv_mode.obj)을(를) 로드했습니다.
+        _get_startup_commit_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(commit_mode.obj)을(를) 로드했습니다.
+        _get_startup_file_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(file_mode.obj)을(를) 로드했습니다.
+        _get_startup_new_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(new_mode.obj)을(를) 로드했습니다.
+        _get_startup_thread_locale_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(thread_locale.obj)을(를) 로드했습니다.
+        "void __cdecl __scrt_initialize_type_info(void)" (?__scrt_initialize_type_info@@YAXXZ)을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(tncleanup.obj)을(를) 로드했습니다.
+        _should_initialize_environment을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(env_mode.obj)을(를) 로드했습니다.
+        _initialize_invalid_parameter_handler을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(invalid_parameter_handler.obj)을(를) 로드했습니다.
+        _initialize_denormal_control을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(denormal_control.obj)을(를) 로드했습니다.
+        __scrt_initialize_default_local_stdio_options을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(default_local_stdio_options.obj)을(를) 로드했습니다.
+        __scrt_is_user_matherr_present을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(matherr_detection.obj)을(를) 로드했습니다.
+        __scrt_get_dyn_tls_init_callback을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(dyn_tls_init.obj)을(를) 로드했습니다.
+        __scrt_get_dyn_tls_dtor_callback을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(dyn_tls_dtor.obj)을(를) 로드했습니다.
+        __scrt_get_show_window_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)을(를) 로드했습니다.
+        _RTC_Initialize을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(initsect.obj)을(를) 로드했습니다.
+        __xi_a을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(initializers.obj)을(를) 로드했습니다.
+   /DISALLOWLIB:msvcrt.lib을(를) 처리했습니다.
+   /DISALLOWLIB:libcmt.lib을(를) 처리했습니다.
+   /DISALLOWLIB:libcmtd.lib을(를) 처리했습니다.
+   /DISALLOWLIB:vcruntime.lib을(를) 처리했습니다.
+  /DEFAULTLIB:vcruntimed.lib을(를) 처리했습니다.
+   /DISALLOWLIB:libvcruntime.lib을(를) 처리했습니다.
+   /DISALLOWLIB:libvcruntimed.lib을(를) 처리했습니다.
+   /DISALLOWLIB:ucrt.lib을(를) 처리했습니다.
+  /DEFAULTLIB:ucrtd.lib을(를) 처리했습니다.
+   /DISALLOWLIB:libucrt.lib을(를) 처리했습니다.
+   /DISALLOWLIB:libucrtd.lib을(를) 처리했습니다.
+        "void __cdecl _RTC_StackFailure(void *,char const *)" (?_RTC_StackFailure@@YAXPEAXPEBD@Z)을(를) 찾았습니다.
+          msvcrtd.lib(stack.obj)에서 참조됩니다.
+          msvcrtd.lib(error.obj)을(를) 로드했습니다.
+        _RTC_SetErrorFuncW을(를) 찾았습니다.
+          msvcrtd.lib(init.obj)에서 참조됩니다.
+          msvcrtd.lib(userapi.obj)을(를) 로드했습니다.
+        __isa_available_init을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          msvcrtd.lib(cpu_disp.obj)을(를) 로드했습니다.
+        __scrt_is_ucrt_dll_in_use을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          msvcrtd.lib(ucrt_detection.obj)을(를) 로드했습니다.
+        "void __cdecl operator delete[](void *)" (??_V@YAXPEAX@Z)을(를) 찾았습니다.
+          msvcrtd.lib(delete_array_size.obj)에서 참조됩니다.
+          msvcrtd.lib(delete_array.obj)을(를) 로드했습니다.
+        _guard_dispatch_icall_nop을(를) 찾았습니다.
+          msvcrtd.lib(guard_support.obj)에서 참조됩니다.
+          msvcrtd.lib(guard_dispatch.obj)을(를) 로드했습니다.
+        _guard_xfg_dispatch_icall_nop을(를) 찾았습니다.
+          msvcrtd.lib(guard_support.obj)에서 참조됩니다.
+          msvcrtd.lib(guard_xfg_dispatch.obj)을(를) 로드했습니다.
+        "int __cdecl _RTC_GetSrcLine(unsigned char *,wchar_t *,unsigned long,int *,wchar_t *,unsigned long)" (?_RTC_GetSrcLine@@YAHPEAEPEA_WKPEAH1K@Z)을(를) 찾았습니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          msvcrtd.lib(pdblkup.obj)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+        __imp_PeekMessageW을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          user32.lib(USER32.dll)을(를) 로드했습니다.
+        __imp_PostQuitMessage을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          user32.lib(USER32.dll)을(를) 로드했습니다.
+        __imp_GetSystemMetrics을(를) 찾았습니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          user32.lib(USER32.dll)을(를) 로드했습니다.
+        __imp_UnregisterClassW을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          user32.lib(USER32.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_USER32을(를) 찾았습니다.
+          user32.lib(USER32.dll)에서 참조됩니다.
+          user32.lib(USER32.dll)에서 참조됩니다.
+          user32.lib(USER32.dll)에서 참조됩니다.
+          user32.lib(USER32.dll)에서 참조됩니다.
+          user32.lib(USER32.dll)을(를) 로드했습니다.
+        USER32_NULL_THUNK_DATA을(를) 찾았습니다.
+          user32.lib(USER32.dll)에서 참조됩니다.
+          user32.lib(USER32.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+        __imp_DeleteDC을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          gdi32.lib(GDI32.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_GDI32을(를) 찾았습니다.
+          gdi32.lib(GDI32.dll)에서 참조됩니다.
+          gdi32.lib(GDI32.dll)을(를) 로드했습니다.
+        GDI32_NULL_THUNK_DATA을(를) 찾았습니다.
+          gdi32.lib(GDI32.dll)에서 참조됩니다.
+          gdi32.lib(GDI32.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+        __imp_InitCommonControlsEx을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          comctl32.lib(COMCTL32.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_COMCTL32을(를) 찾았습니다.
+          comctl32.lib(COMCTL32.dll)에서 참조됩니다.
+          comctl32.lib(COMCTL32.dll)을(를) 로드했습니다.
+        COMCTL32_NULL_THUNK_DATA을(를) 찾았습니다.
+          comctl32.lib(COMCTL32.dll)에서 참조됩니다.
+          comctl32.lib(COMCTL32.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+        "class ATL::CAtlBaseModule ATL::_AtlBaseModule" (?_AtlBaseModule@ATL@@3VCAtlBaseModule@1@A)을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          atls.lib(atlbase.obj)을(를) 로드했습니다.
+        __@@_PchSym_@00@UzUPdlipUBUhUrmgvinvwrzgvUexHoryhUhsrkUzgonuxUhixUzgoUzgohUzgohOexckilqUlyqiPiUznwGEUhgwzucOlyq@4B2008FD98C1DD4을(를) 찾았습니다.
+          atls.lib(atlbase.obj)에서 참조됩니다.
+          atls.lib(stdafx.obj)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+        __imp_SystemTimeToVariantTime을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        __imp_VariantTimeToSystemTime을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        __imp_VarUdateFromDate을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        __imp_SysFreeString을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_OLEAUT32을(를) 찾았습니다.
+          oleaut32.lib(OLEAUT32.dll)에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        OLEAUT32_NULL_THUNK_DATA을(를) 찾았습니다.
+          oleaut32.lib(OLEAUT32.dll)에서 참조됩니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+        GdiplusShutdown을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          gdiplus.lib(gdiplus.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_gdiplus을(를) 찾았습니다.
+          gdiplus.lib(gdiplus.dll)에서 참조됩니다.
+          gdiplus.lib(gdiplus.dll)을(를) 로드했습니다.
+        gdiplus_NULL_THUNK_DATA을(를) 찾았습니다.
+          gdiplus.lib(gdiplus.dll)에서 참조됩니다.
+          gdiplus.lib(gdiplus.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+        "__declspec(dllimport) public: __cdecl std::_Lockit::_Lockit(int)" (__imp_??0_Lockit@std@@QEAA@H@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl std::_Lockit::~_Lockit(void)" (__imp_??1_Lockit@std@@QEAA@XZ)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        __std_find_last_trivial_2을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(vector_algorithms.obj)을(를) 로드했습니다.
+        "void __cdecl std::_Xbad_alloc(void)" (?_Xbad_alloc@std@@YAXXZ)을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl std::_Xlength_error(char const *)" (?_Xlength_error@std@@YAXPEBD@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl std::_Xout_of_range(char const *)" (?_Xout_of_range@std@@YAXPEBD@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrCreate(void *)" (?__ExceptionPtrCreate@@YAXPEAX@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrDestroy(void *)" (?__ExceptionPtrDestroy@@YAXPEAX@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrCopy(void *,void const *)" (?__ExceptionPtrCopy@@YAXPEAXPEBX@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrAssign(void *,void const *)" (?__ExceptionPtrAssign@@YAXPEAXPEBX@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrCurrentException(void *)" (?__ExceptionPtrCurrentException@@YAXPEAX@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrRethrow(void const *)" (?__ExceptionPtrRethrow@@YAXPEBX@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "void __cdecl __ExceptionPtrCopyException(void *,void const *,void const *)" (?__ExceptionPtrCopyException@@YAXPEAXPEBX1@Z)을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        _Thrd_yield을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: struct _Cvtvec __cdecl std::_Locinfo::_Getcvt(void)const " (__imp_?_Getcvt@_Locinfo@std@@QEBA?AU_Cvtvec@@XZ)을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: unsigned short const * __cdecl std::_Locinfo::_W_Getdays(void)const " (__imp_?_W_Getdays@_Locinfo@std@@QEBAPEBGXZ)을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: unsigned short const * __cdecl std::_Locinfo::_W_Getmonths(void)const " (__imp_?_W_Getmonths@_Locinfo@std@@QEBAPEBGXZ)을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "int __cdecl std::uncaught_exceptions(void)" (?uncaught_exceptions@std@@YAHXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: bool __cdecl std::ios_base::good(void)const " (__imp_?good@ios_base@std@@QEBA_NXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: int __cdecl std::ios_base::flags(void)const " (__imp_?flags@ios_base@std@@QEBAHXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __int64 __cdecl std::ios_base::width(void)const " (__imp_?width@ios_base@std@@QEBA_JXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __int64 __cdecl std::ios_base::width(__int64)" (__imp_?width@ios_base@std@@QEAA_J_J@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::basic_streambuf<char,struct std::char_traits<char> >(void)" (__imp_??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: virtual __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::~basic_streambuf<char,struct std::char_traits<char> >(void)" (__imp_??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: int __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::sputc(char)" (__imp_?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __int64 __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::sputn(char const *,__int64)" (__imp_?sputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAA_JPEBD_J@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::eback(void)const " (__imp_?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::gptr(void)const " (__imp_?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::pbase(void)const " (__imp_?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::pptr(void)const " (__imp_?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::egptr(void)const " (__imp_?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::gbump(int)" (__imp_?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXH@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::setg(char *,char *,char *)" (__imp_?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::epptr(void)const " (__imp_?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::setp(char *,char *)" (__imp_?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD0@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::setp(char *,char *,char *)" (__imp_?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: char * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::_Pninc(void)" (__imp_?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: virtual __cdecl std::basic_ios<char,struct std::char_traits<char> >::~basic_ios<char,struct std::char_traits<char> >(void)" (__imp_??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: void __cdecl std::basic_ios<char,struct std::char_traits<char> >::setstate(int,bool)" (__imp_?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: class std::basic_ostream<char,struct std::char_traits<char> > * __cdecl std::basic_ios<char,struct std::char_traits<char> >::tie(void)const " (__imp_?tie@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBAPEAV?$basic_ostream@DU?$char_traits@D@std@@@2@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: class std::basic_streambuf<char,struct std::char_traits<char> > * __cdecl std::basic_ios<char,struct std::char_traits<char> >::rdbuf(void)const " (__imp_?rdbuf@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBAPEAV?$basic_streambuf@DU?$char_traits@D@std@@@2@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: char __cdecl std::basic_ios<char,struct std::char_traits<char> >::fill(void)const " (__imp_?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBADXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: char __cdecl std::basic_ios<char,struct std::char_traits<char> >::fill(char)" (__imp_?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAADD@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) protected: __cdecl std::basic_ios<char,struct std::char_traits<char> >::basic_ios<char,struct std::char_traits<char> >(void)" (__imp_??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: __cdecl std::basic_ostream<char,struct std::char_traits<char> >::basic_ostream<char,struct std::char_traits<char> >(class std::basic_streambuf<char,struct std::char_traits<char> > *,bool)" (__imp_??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: virtual __cdecl std::basic_ostream<char,struct std::char_traits<char> >::~basic_ostream<char,struct std::char_traits<char> >(void)" (__imp_??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UEAA@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: void __cdecl std::basic_ostream<char,struct std::char_traits<char> >::_Osfx(void)" (__imp_?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: class std::basic_ostream<char,struct std::char_traits<char> > & __cdecl std::basic_ostream<char,struct std::char_traits<char> >::operator<<(unsigned short)" (__imp_??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@G@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "__declspec(dllimport) public: class std::basic_ostream<char,struct std::char_traits<char> > & __cdecl std::basic_ostream<char,struct std::char_traits<char> >::flush(void)" (__imp_?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "struct std::_Smanip<__int64> __cdecl std::setw(__int64)" (?setw@std@@YA?AU?$_Smanip@_J@1@_J@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::imbue(class std::locale const &)" (?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::sync(void)" (?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual class std::basic_streambuf<char,struct std::char_traits<char> > * __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::setbuf(char *,__int64)" (?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual __int64 __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::xsputn(char const *,__int64)" (?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual __int64 __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::xsgetn(char *,__int64)" (?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual int __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::uflow(void)" (?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "protected: virtual __int64 __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::showmanyc(void)" (?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::_Unlock(void)" (?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        "public: virtual void __cdecl std::basic_streambuf<char,struct std::char_traits<char> >::_Lock(void)" (?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ)을(를) 찾았습니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_MSVCP140D을(를) 찾았습니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+        MSVCP140D_NULL_THUNK_DATA을(를) 찾았습니다.
+          msvcprtd.lib(MSVCP140D.dll)에서 참조됩니다.
+          msvcprtd.lib(MSVCP140D.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+        _purecall을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        memcmp을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          msvcprtd.lib(vector_algorithms.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        memcpy을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          msvcprtd.lib(vector_algorithms.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        memmove을(를) 찾았습니다.
+          atls.lib(atlbase.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        memset을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          atls.lib(atlbase.obj)에서 참조됩니다.
+          msvcprtd.lib(vector_algorithms.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __std_exception_copy을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __std_exception_destroy을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        _CxxThrowException을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __CxxFrameHandler4을(를) 찾았습니다.
+          msvcrtd.lib(new_scalar_nothrow.obj)에서 참조됩니다.
+          msvcrtd.lib(gshandlereh4.obj)에서 참조됩니다.
+          msvcprtd.lib(vector_algorithms.obj)에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140_1D.dll)을(를) 로드했습니다.
+        __C_specific_handler을(를) 찾았습니다.
+          msvcrtd.lib(ehvecdtr.obj)에서 참조됩니다.
+          msvcrtd.lib(gshandlerseh.obj)에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __current_exception을(를) 찾았습니다.
+          msvcrtd.lib(ehvecdtr.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __current_exception_context을(를) 찾았습니다.
+          msvcrtd.lib(ehvecdtr.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __std_type_info_destroy_list을(를) 찾았습니다.
+          msvcrtd.lib(tncleanup.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __C_specific_handler_noexcept을(를) 찾았습니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __vcrt_GetModuleFileNameW을(를) 찾았습니다.
+          msvcrtd.lib(pdblkup.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __vcrt_GetModuleHandleW을(를) 찾았습니다.
+          msvcrtd.lib(pdblkup.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __vcrt_LoadLibraryExW을(를) 찾았습니다.
+          msvcrtd.lib(pdblkup.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        memchr을(를) 찾았습니다.
+          msvcprtd.lib(vector_algorithms.obj)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_VCRUNTIME140D을(를) 찾았습니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_VCRUNTIME140_1D을(를) 찾았습니다.
+          vcruntimed.lib(VCRUNTIME140_1D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140_1D.dll)을(를) 로드했습니다.
+        VCRUNTIME140D_NULL_THUNK_DATA을(를) 찾았습니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140D.dll)을(를) 로드했습니다.
+        VCRUNTIME140_1D_NULL_THUNK_DATA을(를) 찾았습니다.
+          vcruntimed.lib(VCRUNTIME140_1D.dll)에서 참조됩니다.
+          vcruntimed.lib(VCRUNTIME140_1D.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\ucrt\x64\ucrtd.lib 검색 중:
+        __imp__invalid_parameter_noinfo을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__invoke_watson을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_iswspace을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__errno을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_wcscpy_s을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_wcslen을(를) 찾았습니다.
+          pch.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___acrt_iob_func을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___stdio_common_vfwprintf을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___stdio_common_vswprintf을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___stdio_common_vswprintf_s을(를) 찾았습니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___stdio_common_vsnwprintf_s을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_wcsftime을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_calloc을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_free을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_malloc을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__recalloc을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_abort을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_rand을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__localtime64_s을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          sqlite3.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__time64을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__calloc_dbg을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__CrtDbgReport을(를) 찾았습니다.
+          SQLite.obj에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp__CrtDbgReportW을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          CBLEScanner.obj에서 참조됩니다.
+          MFCApplication2.obj에서 참조됩니다.
+          MFCApplication2Dlg.obj에서 참조됩니다.
+          pch.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        strlen을(를) 찾았습니다.
+          CBLEScanner.obj에서 참조됩니다.
+          CSQLiteManager.obj에서 참조됩니다.
+          SQLite.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___stdio_common_vsprintf을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp___stdio_common_vsnprintf_s을(를) 찾았습니다.
+          MFCApplication2.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_realloc을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        strcmp을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __imp_strncmp을(를) 찾았습니다.
+          sqlite3.obj에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _seh_filter_exe을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _set_app_type을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __setusermatherr을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _configure_wide_argv을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _initialize_wide_environment을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _get_wide_winmain_command_line을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _initterm을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _initterm_e을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        exit을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _exit을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _set_fmode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _cexit을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _c_exit을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _register_thread_local_exe_atexit_callback을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _configthreadlocale을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _set_new_mode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __p__commode을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _seh_filter_dll을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _configure_narrow_argv을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _initialize_narrow_environment을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _initialize_onexit_table을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _register_onexit_function을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _execute_onexit_table을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _crt_atexit을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _crt_at_quick_exit을(를) 찾았습니다.
+          msvcrtd.lib(utility.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        terminate을(를) 찾았습니다.
+          msvcrtd.lib(ehvecdtr.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        strcpy_s을(를) 찾았습니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        strcat_s을(를) 찾았습니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __stdio_common_vsprintf_s을(를) 찾았습니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _wmakepath_s을(를) 찾았습니다.
+          msvcrtd.lib(pdblkup.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _wsplitpath_s을(를) 찾았습니다.
+          msvcrtd.lib(pdblkup.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        _rotl을(를) 찾았습니다.
+          msvcprtd.lib(vector_algorithms.obj)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_ucrtbased을(를) 찾았습니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+        ucrtbased_NULL_THUNK_DATA을(를) 찾았습니다.
+          ucrtd.lib(ucrtbased.dll)에서 참조됩니다.
+          ucrtd.lib(ucrtbased.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+        __imp_OutputDebugStringA을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_InitializeCriticalSectionAndSpinCount을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetModuleFileNameW을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetModuleHandleExW을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_CreateActCtxW을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_ActivateActCtx을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_DeactivateActCtx을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_FindActCtxSectionStringW을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_QueryActCtxW을(를) 찾았습니다.
+          mfcs140ud.lib(nolib.obj)에서 참조됩니다.
+          mfcs140ud.lib(stdafx.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetCurrentThreadId을(를) 찾았습니다.
+          msvcrtd.lib(debugger_jmc.obj)에서 참조됩니다.
+          msvcrtd.lib(gs_support.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_ReleaseSRWLockExclusive을(를) 찾았습니다.
+          msvcrtd.lib(thread_safe_statics.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_AcquireSRWLockExclusive을(를) 찾았습니다.
+          msvcrtd.lib(thread_safe_statics.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_WakeAllConditionVariable을(를) 찾았습니다.
+          msvcrtd.lib(thread_safe_statics.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_SleepConditionVariableSRW을(를) 찾았습니다.
+          msvcrtd.lib(thread_safe_statics.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_RtlCaptureContext을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_RtlLookupFunctionEntry을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_RtlVirtualUnwind을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_UnhandledExceptionFilter을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_SetUnhandledExceptionFilter을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetCurrentProcess을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_TerminateProcess을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_IsProcessorFeaturePresent을(를) 찾았습니다.
+          msvcrtd.lib(gs_report.obj)에서 참조됩니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_InitializeSListHead을(를) 찾았습니다.
+          msvcrtd.lib(tncleanup.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_IsDebuggerPresent을(를) 찾았습니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          atls.lib(atlbase.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetStartupInfoW을(를) 찾았습니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_GetModuleHandleW을(를) 찾았습니다.
+          msvcrtd.lib(utility_desktop.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_RaiseException을(를) 찾았습니다.
+          msvcrtd.lib(error.obj)에서 참조됩니다.
+          atls.lib(atlbase.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_VirtualQuery을(를) 찾았습니다.
+          msvcrtd.lib(pdblkup.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        __imp_OutputDebugStringW을(를) 찾았습니다.
+          atls.lib(atlbase.obj)에서 참조됩니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+        wWinMain을(를) 찾았습니다.
+          msvcrtd.lib(exe_wwinmain.obj)에서 참조됩니다.
+          mfcs140ud.lib(appmodul.obj)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\ucrt\x64\ucrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+        "class AFX_MODULE_STATE * __cdecl AfxGetModuleState(void)" (?AfxGetModuleState@@YAPEAVAFX_MODULE_STATE@@XZ)을(를) 찾았습니다.
+          mfcs140ud.lib(appmodul.obj)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+        "int __cdecl AfxWinMain(struct HINSTANCE__ *,struct HINSTANCE__ *,wchar_t *,int)" (?AfxWinMain@@YAHPEAUHINSTANCE__@@0PEA_WH@Z)을(를) 찾았습니다.
+          mfcs140ud.lib(appmodul.obj)에서 참조됩니다.
+          mfc140ud.lib(mfc140ud.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\ucrt\x64\ucrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+  라이브러리가 검색되었습니다.
+  라이브러리를 검색하고 있습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+        InterlockedPushEntrySList을(를) 찾았습니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+        TrySubmitThreadpoolCallback을(를) 찾았습니다.
+          kernel32.lib(KERNEL32.dll)을(를) 로드했습니다.
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+        __scrt_stub_for_acrt_initialize을(를) 찾았습니다.
+          msvcrtd.lib(ucrt_stubs.obj)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+        CoCreateFreeThreadedMarshaler을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        CoCreateInstance을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        CoGetObjectContext을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        CoGetApartmentType을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        CoTaskMemAlloc을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        IIDFromString을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        CoInitializeEx을(를) 찾았습니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        __IMPORT_DESCRIPTOR_ole32을(를) 찾았습니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+        ole32_NULL_THUNK_DATA을(를) 찾았습니다.
+          ole32.lib(ole32.dll)에서 참조됩니다.
+          ole32.lib(ole32.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+        SetErrorInfo을(를) 찾았습니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        GetErrorInfo을(를) 찾았습니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        SysAllocString을(를) 찾았습니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+        SysStringLen을(를) 찾았습니다.
+          oleaut32.lib(OLEAUT32.dll)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\ucrt\x64\ucrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+  라이브러리가 검색되었습니다.
+  라이브러리를 검색하고 있습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\ucrt\x64\ucrtd.lib 검색 중:
+  라이브러리가 검색되었습니다.
+  라이브러리를 검색하고 있습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\ucrt\x64\ucrtd.lib 검색 중:
+  라이브러리가 검색되었습니다.
+  Pass 1이 끝났습니다.
+  라이브러리를 검색하고 있습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\kernel32.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfc140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\mfcs140ud.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib 검색 중:
+        _load_config_used을(를) 찾았습니다.
+          msvcrtd.lib(loadcfg.obj)을(를) 로드했습니다.
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\user32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comctl32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\atlmfc\lib\x64\atls.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ole32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oleaut32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\gdiplus.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib 검색 중:
+      C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib 검색 중:
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib 검색 중:
+        __guard_memcpy_fptr을(를) 찾았습니다.
+          msvcrtd.lib(loadcfg.obj)에서 참조됩니다.
+          vcruntimed.lib(softmemtag.obj)을(를) 로드했습니다.
+  라이브러리가 검색되었습니다.
+  mt.exe 호출 중:
+   /verbose
+   "/out:C:\Users\yungyu\AppData\Local\Temp\lnk{91CC802C-FC97-4491-AB78-D78F9D1A4B22}.tmp"
+   /manifest
+   "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\Include\Manifest\dpiaware.manifest"
+   "C:\Users\yungyu\AppData\Local\Temp\lnk{344FBA20-03BF-459E-BDD2-34708FB12206}.tmp"
+  rc.exe 호출 중:
+   /v
+   /x
+   /fo
+   "C:\Users\yungyu\AppData\Local\Temp\lnk{97A905B2-D8CE-41DA-889C-96C6BAC297EE}.tmp"
+   "C:\Users\yungyu\AppData\Local\Temp\lnk{310BFB56-E9DA-413C-971E-8E47E7F3FB77}.tmp"
+  Microsoft (R) Windows (R) Resource Compiler Version 10.0.10011.16384
+  
+  Copyright (C) Microsoft Corporation.  All rights reserved.
+  
+  
+  Using codepage 949 as default
+  Creating C:\Users\yungyu\AppData\Local\Temp\lnk{97A905B2-D8CE-41DA-889C-96C6BAC297EE}.tmp
+  
+  
+  C:\Users\yungyu\AppData\Local\Temp\lnk{310BFB56-E9DA-413C-971E-8E47E7F3FB77}.tmp.
+  Writing 24:1,	lang:0x409,	size 798
+  cvtres.exe 호출 중:
+   /machine:amd64
+   /verbose
+   /out:"C:\Users\yungyu\AppData\Local\Temp\lnk{EF7433C9-4B6F-46B7-BF59-F20997B417F9}.tmp"
+   /readonly
+   "MFCApplication2\x64\Debug\MFCApplication2.res"
+   "C:\Users\yungyu\AppData\Local\Temp\lnk{97A905B2-D8CE-41DA-889C-96C6BAC297EE}.tmp"
+  Microsoft (R) Windows Resource To Object Converter 버전 14.44.35207.1
+  Copyright (c) Microsoft Corporation. All rights reserved.
+  
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:1, 언어:0x0412, 플래그:0x1010, 크기:1640
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:2, 언어:0x0412, 플래그:0x1010, 크기:744
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:3, 언어:0x0412, 플래그:0x1010, 크기:488
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:4, 언어:0x0412, 플래그:0x1010, 크기:296
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:5, 언어:0x0412, 플래그:0x1010, 크기:3752
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:6, 언어:0x0412, 플래그:0x1010, 크기:2216
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:7, 언어:0x0412, 플래그:0x1010, 크기:1736
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:8, 언어:0x0412, 플래그:0x1010, 크기:1384
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:9, 언어:0x0412, 플래그:0x1010, 크기:37835
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:10, 언어:0x0412, 플래그:0x1010, 크기:9640
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:11, 언어:0x0412, 플래그:0x1010, 크기:4264
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:12, 언어:0x0412, 플래그:0x1010, 크기:2440
+  리소스를 추가하고 있습니다. 형식:ICON, 이름:13, 언어:0x0412, 플래그:0x1010, 크기:1128
+  리소스를 추가하고 있습니다. 형식:GROUP_ICON, 이름:128, 언어:0x0412, 플래그:0x1030, 크기:188
+  리소스를 추가하고 있습니다. 형식:DIALOG, 이름:100, 언어:0x0412, 플래그:0x1030, 크기:320
+  리소스를 추가하고 있습니다. 형식:DIALOG, 이름:102, 언어:0x0412, 플래그:0x1030, 크기:222
+  리소스를 추가하고 있습니다. 형식:VERSION, 이름:1, 언어:0x0412, 플래그:0x30, 크기:784
+  리소스를 추가하고 있습니다. 형식:STRING, 이름:7, 언어:0x0412, 플래그:0x1030, 크기:82
+  리소스를 추가하고 있습니다. 형식:MANIFEST, 이름:1, 언어:0x0409, 플래그:0x30, 크기:798
+  사용되지 않은 라이브러리:
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\msimg32.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\comdlg32.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\winspool.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\advapi32.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shell32.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\shlwapi.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uxtheme.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\windowscodecs.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\uuid.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\oledlg.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\urlmon.lib
+    C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib
+    C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\lib\x64\OLDNAMES.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\wininet.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\ws2_32.lib
+    C:\Program Files (x86)\Windows Kits\10\Lib\10.0.22621.0\um\x64\mswsock.lib
+  Pass 2를 시작하고 있습니다.
+       MFCApplication2.res
+       sqlite3.obj
+       SQLite.obj
+       pch.obj
+       MFCApplication2Dlg.obj
+       MFCApplication2.obj
+       CSQLiteManager.obj
+       CBLEScanner.obj
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       kernel32.lib(KERNEL32.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfc140ud.lib(mfc140ud.dll)
+       mfcs140ud.lib(appmodul.obj)
+       mfcs140ud.lib(nolib.obj)
+       mfcs140ud.lib(stdafx.obj)
+       msvcrtd.lib(argv_mode.obj)
+       msvcrtd.lib(commit_mode.obj)
+       msvcrtd.lib(default_local_stdio_options.obj)
+       msvcrtd.lib(denormal_control.obj)
+       msvcrtd.lib(env_mode.obj)
+       msvcrtd.lib(file_mode.obj)
+       msvcrtd.lib(fltused.obj)
+       msvcrtd.lib(invalid_parameter_handler.obj)
+       msvcrtd.lib(matherr.obj)
+       msvcrtd.lib(new_mode.obj)
+       msvcrtd.lib(thread_locale.obj)
+       msvcrtd.lib(ehvecdtr.obj)
+       msvcrtd.lib(std_type_info_static.obj)
+       msvcrtd.lib(tncleanup.obj)
+       msvcrtd.lib(delete_array.obj)
+       msvcrtd.lib(delete_array_size.obj)
+       msvcrtd.lib(delete_scalar_size.obj)
+       msvcrtd.lib(new_scalar_nothrow.obj)
+       msvcrtd.lib(std_nothrow.obj)
+       msvcrtd.lib(thread_safe_statics.obj)
+       msvcrtd.lib(exe_wwinmain.obj)
+       msvcrtd.lib(tlssup.obj)
+       msvcrtd.lib(initializers.obj)
+       msvcrtd.lib(utility.obj)
+       msvcrtd.lib(ucrt_stubs.obj)
+       msvcrtd.lib(gs_cookie.obj)
+       msvcrtd.lib(gs_report.obj)
+       msvcrtd.lib(gs_support.obj)
+       msvcrtd.lib(debugger_jmc.obj)
+       msvcrtd.lib(guard_support.obj)
+       msvcrtd.lib(loadcfg.obj)
+       msvcrtd.lib(dyn_tls_dtor.obj)
+       msvcrtd.lib(dyn_tls_init.obj)
+       msvcrtd.lib(matherr_detection.obj)
+       msvcrtd.lib(ucrt_detection.obj)
+       msvcrtd.lib(cpu_disp.obj)
+       msvcrtd.lib(utility_desktop.obj)
+       msvcrtd.lib(error.obj)
+       msvcrtd.lib(init.obj)
+       msvcrtd.lib(initsect.obj)
+       msvcrtd.lib(pdblkup.obj)
+       msvcrtd.lib(stack.obj)
+       msvcrtd.lib(userapi.obj)
+       msvcrtd.lib(gshandler.obj)
+       msvcrtd.lib(gshandlereh4.obj)
+       msvcrtd.lib(gshandlerseh.obj)
+       msvcrtd.lib(amdsecgs.obj)
+       msvcrtd.lib(guard_dispatch.obj)
+       msvcrtd.lib(guard_xfg_dispatch.obj)
+       user32.lib(USER32.dll)
+       user32.lib(USER32.dll)
+       user32.lib(USER32.dll)
+       user32.lib(USER32.dll)
+       user32.lib(USER32.dll)
+       user32.lib(USER32.dll)
+       gdi32.lib(GDI32.dll)
+       gdi32.lib(GDI32.dll)
+       gdi32.lib(GDI32.dll)
+       comctl32.lib(COMCTL32.dll)
+       comctl32.lib(COMCTL32.dll)
+       comctl32.lib(COMCTL32.dll)
+       atls.lib(atlbase.obj)
+       atls.lib(stdafx.obj)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       ole32.lib(ole32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       oleaut32.lib(OLEAUT32.dll)
+       gdiplus.lib(gdiplus.dll)
+       gdiplus.lib(gdiplus.dll)
+       gdiplus.lib(gdiplus.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(MSVCP140D.dll)
+       msvcprtd.lib(vector_algorithms.obj)
+       vcruntimed.lib(VCRUNTIME140_1D.dll)
+       vcruntimed.lib(VCRUNTIME140_1D.dll)
+       vcruntimed.lib(VCRUNTIME140_1D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(VCRUNTIME140D.dll)
+       vcruntimed.lib(softmemtag.obj)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+       ucrtd.lib(ucrtbased.dll)
+  Pass 2가 끝났습니다.
+  MFCApplication2.vcxproj -> D:\Project\TheOneEco\MFCApplication2\x64\Debug\MFCApplication2.exe

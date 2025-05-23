@@ -1,0 +1,26 @@
+# Visual Studio 관련
+.vs/
+*.VC.db
+*.sdf
+*.suo
+*.user
+
+# 빌드 결과물
+Debug/
+Release/
+x64/
+*.obj
+*.idb
+*.pch
+*.ipch
+*.ilk
+*.exe
+*.dll
+*.lib
+*.log
+*.tlog
+*.res
+*.aps
+
+# 시스템/인덱스 캐시
+FileContentIndex/
