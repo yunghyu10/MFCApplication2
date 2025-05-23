@@ -24,3 +24,24 @@ x64/
 
 # 시스템/인덱스 캐시
 FileContentIndex/
+
+# Visual Studio 환경 관련 폴더/파일 무시
+.vs/
+*.suo
+*.user
+*.VC.db
+*.opendb
+
+# 빌드 결과물 무시
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.idb
+*.log
+*.tlog
+
+# 기타
+*.sqlite
+*.db

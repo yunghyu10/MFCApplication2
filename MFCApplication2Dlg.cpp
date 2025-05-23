@@ -66,6 +66,7 @@ BEGIN_MESSAGE_MAP(CMFCApplication2Dlg, CDialogEx)
 	ON_WM_PAINT()
 	ON_WM_QUERYDRAGICON()
 	ON_WM_TIMER()
+	ON_WM_CTLCOLOR()
 END_MESSAGE_MAP()
 
 
@@ -101,6 +102,90 @@ BOOL CMFCApplication2Dlg::OnInitDialog()
 	SetIcon(m_hIcon, FALSE);		// 작은 아이콘을 설정합니다.
 
 	// TODO: 여기에 추가 초기화 작업을 추가합니다.
+	UINT subtitleID[] = {
+	IDC_STATICSUBTITLE20,
+	IDC_STATICSUBTITLE21,
+	IDC_STATICSUBTITLE22,
+	IDC_STATICSUBTITLE23,
+	IDC_STATICSUBTITLE24,
+	IDC_STATICSUBTITLE25,
+	IDC_STATICSUBTITLE26,
+	IDC_STATICSUBTITLE27,
+	IDC_STATICSUBTITLE28,
+	IDC_STATICSUBTITLE29
+	};
+	UINT itemtitleID[] = {
+	IDC_STATICITEM0,
+	IDC_STATICITEM1,
+	IDC_STATICITEM2,
+	IDC_STATICITEM3,
+	IDC_STATICITEM4
+	};
+	
+	m_Titlefont.CreateFontW(
+		28, 0, 0, 0, FW_BOLD, FALSE, FALSE, FALSE,
+		DEFAULT_CHARSET, OUT_OUTLINE_PRECIS,
+		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY,
+		VARIABLE_PITCH, _T("Malgun Gothic") // 또는 원하는 글꼴
+	);
+	m_Subtitlefont.CreateFontW(
+		20, 0, 0, 0, FW_BOLD, FALSE, FALSE, FALSE,
+		DEFAULT_CHARSET, OUT_OUTLINE_PRECIS,
+		CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY,
+		VARIABLE_PITCH, _T("Malgun Gothic") // 또는 원하는 글꼴
+	);
+	GetDlgItem(IDC_STATICTITLE)->SetFont(&m_Titlefont);
+	//GetDlgItem(IDC_STATICSUBTITLE)->SetFont(&m_Subtitlefont);
+
+	for (int i = 0; i < _countof(subtitleID); ++i)
+	{
+		CWnd* pWnd = GetDlgItem(subtitleID[i]);
+		if (pWnd) pWnd->SetFont(&m_Subtitlefont);
+	}
+	for (int i = 0; i < _countof(itemtitleID); ++i)
+	{
+		CWnd* pWnd = GetDlgItem(itemtitleID[i]);
+		if (pWnd) pWnd->SetFont(&m_Subtitlefont);
+	}
+
+	// 상태 폰트 생성
+	m_fontStatus.CreateFontW(20, 0, 0, 0, FW_BOLD, FALSE, FALSE, FALSE,
+		DEFAULT_CHARSET, OUT_DEFAULT_PRECIS, CLIP_DEFAULT_PRECIS, CLEARTYPE_QUALITY,
+		VARIABLE_PITCH, _T("Malgun Gothic"));
+
+	m_statusStyles[STATUS_ON] = { _T("통전"),    RGB(0, 255, 0),    IDC_STATIC_STATUS1, CPoint(20, 20) };
+	m_statusStyles[STATUS_OFF] = { _T("정전"),    RGB(255, 165, 0),  IDC_STATIC_STATUS2, CPoint(20, 60) };
+	m_statusStyles[STATUS_OVERHEAT] = { _T("과열"),    RGB(255, 165, 0),  IDC_STATIC_STATUS3, CPoint(20, 100) };
+	m_statusStyles[STATUS_HUMIDITY] = { _T("과습"),    RGB(255, 165, 0),  IDC_STATIC_STATUS4, CPoint(20, 140) };
+	m_statusStyles[STATUS_NORMAL] = { _T("정상"),    RGB(0, 255, 0),    IDC_STATIC_STATUS5, CPoint(20, 180) };
+	m_statusStyles[STATUS_OPEN] = { _T("개"),      RGB(255, 165, 0),  IDC_STATIC_STATUS6, CPoint(20, 220) };
+	m_statusStyles[STATUS_CLOSE] = { _T("폐"),      RGB(0, 255, 0),    IDC_STATIC_STATUS7, CPoint(20, 260) };
+	m_statusStyles[STATUS_WORKING] = { _T("작업중"),  RGB(255, 165, 0),  IDC_STATIC_STATUS8, CPoint(20, 300) };
+
+	for (int i = 0; i < STATUS_COUNT; ++i)
+	{
+		CWnd* pWnd = GetDlgItem(m_statusStyles[i].controlID);
+		if (pWnd)
+		{
+			// 위치 조정
+			CRect rect;
+			pWnd->GetWindowRect(&rect);
+			ScreenToClient(&rect);
+			int width = rect.Width();
+			int height = rect.Height();
+
+			pWnd->SetWindowPos(nullptr,
+				m_statusStyles[i].position.x,
+				m_statusStyles[i].position.y,
+				width, height,
+				SWP_NOZORDER);
+
+			// 텍스트 및 폰트 설정
+			pWnd->SetFont(&m_fontStatus);
+			pWnd->SetWindowText(m_statusStyles[i].text);
+		}
+	}
+
 
 	return TRUE;  // 포커스를 컨트롤에 설정하지 않으면 TRUE를 반환합니다.
 }
@@ -170,3 +255,46 @@ void CMFCApplication2Dlg::OnTimer(UINT_PTR nIDEvent)
 	CDialogEx::OnTimer(nIDEvent);
 }
 
+
+void CMFCApplication2Dlg::SetStatus(int index, STATUS_TYPE type)
+{
+	{
+		if (index < 0 || index >= _countof(m_statusStates))
+			return;
+
+		// 상태를 업데이트
+		m_statusStates[index] = type;
+
+		// 컨트롤 ID 가져오기
+		UINT ctrlID = m_statusIDs[index];
+		CWnd* pWnd = GetDlgItem(ctrlID);
+		if (pWnd)
+		{
+			// 텍스트 업데이트
+			pWnd->SetWindowText(m_statusStyles[type].text);
+			pWnd->Invalidate(); // 다시 그려서 OnCtlColor 호출 유도
+		}
+	}
+}
+
+HBRUSH CMFCApplication2Dlg::OnCtlColor(CDC* pDC, CWnd* pWnd, UINT nCtlColor)
+{
+	HBRUSH hbr = CDialogEx::OnCtlColor(pDC, pWnd, nCtlColor);
+
+	// TODO:  여기서 DC의 특성을 변경합니다.
+	for (int i = 0; i < STATUS_COUNT; ++i)
+	{
+		if (pWnd->GetDlgCtrlID() == m_statusStyles[i].controlID)
+		{
+			pDC->SetTextColor(RGB(0, 0, 0));
+			pDC->SetBkColor(m_statusStyles[i].bgColor);
+
+			if (!m_brushes[i].GetSafeHandle())
+				m_brushes[i].CreateSolidBrush(m_statusStyles[i].bgColor);
+
+			return m_brushes[i];
+		}
+	}
+
+	return hbr;
+}
