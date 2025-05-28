@@ -1,34 +1,10 @@
-# Visual Studio 관련
-.vs/
-*.VC.db
-*.sdf
-*.suo
-*.user
-
-# 빌드 결과물
-Debug/
-Release/
-x64/
-*.obj
-*.idb
-*.pch
-*.ipch
-*.ilk
-*.exe
-*.dll
-*.lib
-*.log
-*.tlog
-*.res
-*.aps
-
-# 시스템/인덱스 캐시
-FileContentIndex/
 
 # Visual Studio 환경 관련 폴더/파일 무시
 .vs/
 *.suo
 *.user
+*.aps
+*.ncb
 *.VC.db
 *.opendb
 
@@ -37,10 +13,13 @@ x64/
 Debug/
 Release/
 *.obj
+*.exe
+*.ilk
 *.pdb
 *.idb
 *.log
 *.tlog
+*.ipch
 
 # 기타
 *.sqlite
