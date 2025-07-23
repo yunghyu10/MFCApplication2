@@ -1,4 +1,4 @@
-/******************************************************************************
+﻿/******************************************************************************
 ** This file is an amalgamation of many separate C source files from SQLite
 ** version 3.7.7.1.  By combining all the individual C code files into this 
 ** single large file, the entire code can be compiled as a single translation
@@ -21,6 +21,7 @@
 
 #pragma warning(disable: 4005)
 #pragma warning(disable: 4996)
+
 
 #define _CRT_SECURE_NO_WARNINGS
 #define _WINSOCK_DEPRECATED_NO_WARNINGS

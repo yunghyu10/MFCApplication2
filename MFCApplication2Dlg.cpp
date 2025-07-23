@@ -4,9 +4,13 @@
 
 #include "pch.h"
 #include "framework.h"
+#include "StatusDefs.h"
 #include "MFCApplication2.h"
 #include "MFCApplication2Dlg.h"
 #include "afxdialogex.h"
+#include "DetailDialog.h"
+#include "CommonUtil.h"
+#include "resource.h"
 
 #ifdef _DEBUG
 #define new DEBUG_NEW
@@ -45,15 +49,28 @@ void CAboutDlg::DoDataExchange(CDataExchange* pDX)
 BEGIN_MESSAGE_MAP(CAboutDlg, CDialogEx)
 END_MESSAGE_MAP()
 
+enum TopItemIndex {
+	TOP_DATETIME = 0,
+	TOP_TITLE,
+	TOP_DB_BUTTON,
+	TOP_DETAIL_BUTTON
+};
 
 // CMFCApplication2Dlg 대화 상자
-
-
-
 CMFCApplication2Dlg::CMFCApplication2Dlg(CWnd* pParent /*=nullptr*/)
-	: CDialogEx(IDD_MFCAPPLICATION2_DIALOG, pParent)
+ : CDialogEx(IDD_MFCAPPLICATION2_DIALOG, pParent)
 {
 	m_hIcon = AfxGetApp()->LoadIcon(IDR_MAINFRAME);
+	//InitializeStatusStyleMap();
+}
+
+CMFCApplication2Dlg::~CMFCApplication2Dlg()
+{
+	if (m_pdetailDialog)
+	{
+		delete m_pdetailDialog;
+		m_pdetailDialog = nullptr;
+	}
 }
 
 void CMFCApplication2Dlg::DoDataExchange(CDataExchange* pDX)
@@ -63,23 +80,29 @@ void CMFCApplication2Dlg::DoDataExchange(CDataExchange* pDX)
 	// 항목 라벨 (세로)
 	for (int row = 0; row < 5; ++row)
 	{
-		DDX_Control(pDX, IDC_STATICITEM0 + row, m_staticItemLabel[row]);
+		//DDX_Control(pDX, IDC_STATICITEM0 + row, m_staticItemLabel[row]);
 	}
 
 	// 배전반 제목 (가로)
 	for (int col = 0; col < 10; ++col)
 	{
-		DDX_Control(pDX, IDC_STATICSUBTITLE20 + col, m_staticSubtitle[col]);
+		//DDX_Control(pDX, IDC_STATICSUBTITLE20 + col, m_staticSubtitle[col]);
 	}
 
 	// 상태 STATIC 텍스트 (항목 × 패널)
-	for (int row = 0; row < 5; ++row)
+	for (int col = 0; col < 10; ++col)
 	{
-		for (int col = 0; col < 10; ++col)
+		for (int row = 0; row < 5; ++row)
 		{
-			DDX_Control(pDX, m_statusIDs[row][col], m_staticStatus[row][col]);
+		//	DDX_Control(pDX, m_statusIDs[row][col], m_staticStatus[row][col]);
 		}
 	}
+
+	//DDX_Control(pDX, IDC_BUTTON_SQLITE, m_btnSQLite);
+	//DDX_Control(pDX, IDC_BUTTON_DETAIL, m_btnDetail);
+	DDX_Control(pDX, IDC_STATIC_DATETIME, m_staticDateTime);
+
+
 }
 
 BEGIN_MESSAGE_MAP(CMFCApplication2Dlg, CDialogEx)
@@ -89,89 +112,432 @@ BEGIN_MESSAGE_MAP(CMFCApplication2Dlg, CDialogEx)
 	ON_WM_TIMER()
 	ON_WM_SIZE()
 	ON_WM_CTLCOLOR()
+	ON_BN_CLICKED(IDC_BUTTON_DETAIL, &CMFCApplication2Dlg::OnBnClickedButtonDetail)
+	ON_BN_CLICKED(IDC_BUTTON_SQLITE, &CMFCApplication2Dlg::OnBnClickedButtonSqlite)
+	ON_MESSAGE(WM_USER + 1, &CMFCApplication2Dlg::OnDetailDialogClosed)
 END_MESSAGE_MAP()
+
+void CMFCApplication2Dlg::InitializeStatusIDs()
+{
+	int base = IDC_STATIC_STATUS11;
+	for (int col = 0; col < 10; ++col)
+	{
+		for (int row = 0; row < 5; ++row)
+		{
+			int ctrlID = base + col * 5 + row;
+			m_statusIDs[row][col] = ctrlID;
+		}
+	}
+}
 
 
 // CMFCApplication2Dlg 메시지 처리기
+
+void CMFCApplication2Dlg::InitPanelStatusToNormal()
+{
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		for (int j = 0; j < ITEM_COUNT; ++j)
+		{
+			StatusType type = STATUS_NORMAL; // 초기 상태 가정
+			StatusStyle style = GetStatusStyle(type);
+			m_staticStatus[i][j].SetBoldFont();  // ✅ 볼드 폰트 적용
+			SetFont(&m_BoldFont);
+
+			m_staticStatus[i][j].SetBkColor(style.bgColor);
+			m_staticStatus[i][j].SetWindowText(StatusTypeToString(type));
+		}
+	}
+
+	CString initialResultText = _T("통전, 정상, 정상, 작업중, 폐");
+
+	for (int row = 0; row < PANEL_COUNT; ++row)
+	{
+		m_panelData[row].resultText = initialResultText;
+		ApplyResultTextToPanel(row, initialResultText);
+	}
+
+	TRACE(_T("▶ 모든 패널 초기화 완료: 상태 = %s\n"), initialResultText);
+}
+
+void CMFCApplication2Dlg::InitPanelStatus()
+{
+	for (int row = 0; row < PANEL_COUNT; ++row)
+	{
+		for (int col = 0; col < ITEM_COUNT; ++col)
+		{
+			// 초기 상태는 모두 STATUS_NORMAL (정상)
+			StatusType type = STATUS_NORMAL;
+			const StatusStyle& style = GetStatusStyle(type);
+
+			// 텍스트 및 색상 초기화
+			m_staticStatus[row][col].SetWindowText(StatusTypeToString(type));
+			m_staticStatus[row][col].SetBkColor(style.bgColor);
+			m_staticStatus[row][col].SetTextColor(style.textColor);
+			m_staticStatus[row][col].SetShouldBlink(false);
+		}
+	}
+}
+
+
+bool CMFCApplication2Dlg::IsBlinkTarget(StatusType type)
+{
+	
+		switch (type)
+		{
+			// 점멸 대상 아님
+			case STATUS_NORMAL:
+			case STATUS_DOOR_CLOSED:
+			//case STATUS_WORKABLE:      // 사용 안 한다면 제외
+				return false;
+
+			// 점멸 대상
+			case STATUS_ALL_OFF:
+			case STATUS_LOSS:
+			case STATUS_UNDER:
+			case STATUS_L1_UNDER:
+			case STATUS_L2_UNDER:
+			case STATUS_L3_UNDER:
+			case STATUS_L1_LOSS:
+			case STATUS_L2_LOSS:
+			case STATUS_L3_LOSS:
+			case STATUS_L1_OVERHEAT:
+			case STATUS_L2_OVERHEAT:
+			case STATUS_L3_OVERHEAT:
+			case STATUS_L1_RISE_FAST:
+			case STATUS_L2_RISE_FAST:
+			case STATUS_L3_RISE_FAST:
+			case STATUS_OVERHEAT:
+			case STATUS_HUMIDITY_HIGH:
+			case STATUS_WORKING:
+			case STATUS_DOOR_OPEN:
+				return true;
+
+			// 정의되지 않은 상태는 점멸 안 함 (또는 true로 바꿔도 됨)
+			default:
+				return false;
+		}
+	
+}
+
+StatusType CMFCApplication2Dlg::GetStatusTypeFromText(const CString& text)
+{
+	for (const auto& pair : g_statusStyleMap)
+	{
+		if (pair.second.text == text)
+			return pair.first;
+	}
+	return STATUS_UNDEFINED;
+}
+
+void CMFCApplication2Dlg::RefreshStatusBoard()
+{
+	if (!m_pSharedPanelData)
+		return;
+
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		const CString& result = m_pSharedPanelData[i].resultText;
+		ApplyResultTextToPanel(i, result);
+	}
+}
 
 BOOL CMFCApplication2Dlg::OnInitDialog()
 {
 	CDialogEx::OnInitDialog();
 
-	// 시스템 메뉴에 "정보..." 메뉴 항목을 추가합니다.
-
-	// IDM_ABOUTBOX는 시스템 명령 범위에 있어야 합니다.
+	// ⬛ 시스템 메뉴에 "정보..." 메뉴 항목 추가
 	ASSERT((IDM_ABOUTBOX & 0xFFF0) == IDM_ABOUTBOX);
 	ASSERT(IDM_ABOUTBOX < 0xF000);
 
 	CMenu* pSysMenu = GetSystemMenu(FALSE);
 	if (pSysMenu != nullptr)
 	{
-		BOOL bNameValid;
 		CString strAboutMenu;
-		bNameValid = strAboutMenu.LoadString(IDS_ABOUTBOX);
-		ASSERT(bNameValid);
-		if (!strAboutMenu.IsEmpty())
+		if (strAboutMenu.LoadString(IDS_ABOUTBOX) && !strAboutMenu.IsEmpty())
 		{
 			pSysMenu->AppendMenu(MF_SEPARATOR);
 			pSysMenu->AppendMenu(MF_STRING, IDM_ABOUTBOX, strAboutMenu);
 		}
 	}
+	
+	m_brushNormal.CreateSolidBrush(RGB(240, 240, 240));  // 시스템 배경색과 유사
 
-	// 이 대화 상자의 아이콘을 설정합니다.  응용 프로그램의 주 창이 대화 상자가 아닐 경우에는
-	//  프레임워크가 이 작업을 자동으로 수행합니다.
-	SetIcon(m_hIcon, TRUE);			// 큰 아이콘을 설정합니다.
-	SetIcon(m_hIcon, FALSE);		// 작은 아이콘을 설정합니다.
+	InitializeStatusStyleMap();
 
-	// TODO: 여기에 추가 초기화 작업을 추가합니다.
+	// ⬛ 아이콘 설정
+	SetIcon(m_hIcon, TRUE);   // 큰 아이콘
+	SetIcon(m_hIcon, FALSE);  // 작은 아이콘
 
+	// ⬛ 기준 다이얼로그 크기 저장 (비율 계산용)
+	CRect clientRect;
+	GetClientRect(&clientRect);
+	m_baseWidth = clientRect.Width();
+	m_baseHeight = clientRect.Height();
 
-	 // 폰트 생성
-	m_sharedFont.DeleteObject();  // 기존 폰트 제거
+	// ⬛ 공통 폰트 생성
+	m_sharedFont.DeleteObject();
 	m_sharedFont.CreatePointFont(90, _T("맑은 고딕"));
 
-	// 크기 재배치
-	ResizeControls();
+	// ⬛ 상태 스타일 및 브러시 초기화
 
 
-	// 상태별 텍스트 및 색상 정의 (예시)
-	m_statusStyles[STATUS_ON] = { _T("통전"),    RGB(0, 255, 0) };
-	m_statusStyles[STATUS_OFF] = { _T("정전"),    RGB(255, 165, 0) };
-	m_statusStyles[STATUS_OVERHEAT] = { _T("과열"),    RGB(255, 0, 0) };
-	m_statusStyles[STATUS_HUMIDITY] = { _T("과습"),    RGB(0, 0, 255) };
-	m_statusStyles[STATUS_NORMAL] = { _T("정상"),    RGB(0, 255, 0) };
-	m_statusStyles[STATUS_WORKING] = { _T("작업중"),  RGB(255, 255, 0) };
-	m_statusStyles[STATUS_DOOROPEN] = { _T("도어개"),      RGB(180, 180, 180) };
-	m_statusStyles[STATUS_DOORCLOSE] = { _T("도어폐"),      RGB(100, 100, 100) };
+	// ✅ [1] 상단 컨트롤 위치 저장 (시간, 타이틀, 버튼들)
+	int topIDs[4] = { IDC_STATIC_DATETIME, IDC_STATIC_TITLE, IDC_BUTTON_SQLITE, IDC_BUTTON_DETAIL };
+	for (int i = 0; i < 4; ++i)
+	{
+		CWnd* pWnd = GetDlgItem(topIDs[i]);
+		if (pWnd)
+		{
+			pWnd->GetWindowRect(&m_origTopRects[i]);
+			ScreenToClient(&m_origTopRects[i]);
+		}
+	}
 
+	// ✅ [2] 항목명 (세로 라벨: 전압~도어)
+	for (int j = 0; j < ITEM_COUNT; ++j)
+	{
+		int ctrlID = ITEM_ID[j];
+		CWnd* pWnd = GetDlgItem(ctrlID);
+		if (pWnd)
+		{
+			pWnd->GetWindowRect(&m_origItemRects[j]);
+			ScreenToClient(&m_origItemRects[j]);
+		}
+	}
+
+	// ✅ [3] 배전반 제목 (SUBTITLE20~29)
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		int ctrlID = SUBTITLE_ID[i];
+		CWnd* pWnd = GetDlgItem(ctrlID);
+		if (pWnd)
+		{
+			pWnd->GetWindowRect(&m_origSubTitleRects[i]);
+			ScreenToClient(&m_origSubTitleRects[i]);
+		}
+	}
+
+	// ✅ [4] 배전반 상태 STATIC 컨트롤 (STATUS11~105)
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		for (int j = 0; j < ITEM_COUNT; ++j)
+		{
+			int ctrlID = STATUS_ID[i][j];
+			CWnd* pWnd = GetDlgItem(ctrlID);
+			if (pWnd)
+			{
+				pWnd->GetWindowRect(&m_origRects[i][j]);
+				ScreenToClient(&m_origRects[i][j]);
+			}
+		}
+	}
+
+	// ⬛ 상태판 좌측 제목 TRACE (디버깅 용도)
 	for (int col = 0; col < 10; ++col)
 	{
 		HWND hWnd = m_staticSubtitle[col].GetSafeHwnd();
 		TRACE(_T("Subtitle[%d] HWND: %p\n"), col, hWnd);
 	}
 
-	SetStatus(0, 4, STATUS_OFF);
-	return TRUE;  // 포커스를 컨트롤에 설정하지 않으면 TRUE를 반환합니다.
+	// ⬛ 상단 날짜/시간 텍스트 설정
+	CTime now = CTime::GetCurrentTime();
+	CString strTime = now.Format(_T("%Y-%m-%d %H:%M:%S"));
+	m_staticDateTime.SetWindowText(strTime);
+
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		for (int j = 0; j < ITEM_COUNT; ++j)
+		{
+			UINT ctrlID = STATUS_ID[i][j];
+			CWnd* pWnd = GetDlgItem(ctrlID);
+
+			if (!pWnd || !::IsWindow(pWnd->GetSafeHwnd()))
+			{
+				CString msg;
+				msg.Format(_T("❌ GetDlgItem 실패: i=%d, j=%d, id=%d"), i, j, ctrlID);
+				AfxMessageBox(msg);  // 여기까지는 ASSERT 발생 안 함
+				continue;
+			}
+			if (!m_staticStatus[i][j].SubclassDlgItem(ctrlID, this))
+			{
+					CString msg;
+					msg.Format(_T("❌ SubclassDlgItem 실패: i=%d, j=%d, id=%d"), i, j, ctrlID);
+					AfxMessageBox(msg);			
+			}
+			else
+			{
+				TRACE(_T("✅ SubclassDlgItem 성공: i=%d, j=%d, id=%d\n"), i, j, ctrlID);
+			}
+			StatusType type = STATUS_NORMAL;  // 초기 상태를 "정상"으로 가정
+			const StatusStyle& style = GetStatusStyle(type);
+
+			m_staticStatus[i][j].SetWindowText(StatusTypeToString(type));
+			m_staticStatus[i][j].SetBkColor(style.bgColor);
+			//m_staticStatus[i][j].SetShouldBlink(false);
+		}
+	}
+	
+	InitPanelStatusToNormal();  // ✅ 여기서 먼저 초기화
+
+	CRect initRect;
+	GetClientRect(&initRect);
+	m_baseSize = initRect.Size();  // 기준 크기 저장
+
+
+	// ⬛ 점멸 및 시계 타이머 설정
+	SetTimer(TIMER_DISPLAY, 1000, nullptr);  // 1초 주기 시계 갱신
+	SetTimer(TIMER_BLINK, 500, nullptr);  // 500ms 간격으로 점멸
+
+	InitializeStatusIDs();  //  이 한 줄만 추가
+
+	return TRUE; // TRUE 반환 시 포커스를 시스템이 자동 설정
 }
 
-void CMFCApplication2Dlg::SetStatus(int row, int col, StatusType type)
+BOOL CMFCApplication2Dlg::PreTranslateMessage(MSG* pMsg)
 {
-	m_statusValues[row][col] = type;
-	m_staticStatus[row][col].SetWindowText(m_statusStyles[type].text);
-	m_staticStatus[row][col].Invalidate();
+	if (pMsg->message == WM_KEYDOWN && pMsg->wParam == VK_F4)
+	{
+		if (m_pDetailDlg && ::IsWindow(m_pDetailDlg->GetSafeHwnd()))
+		{
+			// 👉 상세정보창이 열려 있으면 닫는다
+			m_lastDetailSize = m_pDetailDlg->m_lastSize;  // ✅ 현재 크기 저장
+			m_pDetailDlg->DestroyWindow();  // 이때 PostNcDestroy()에서 delete this;
+			m_pDetailDlg = nullptr;
+		}
+		else
+		{
+			// 👉 상세정보창이 없으면 연다
+			m_pDetailDlg = new CDetailDialog(this);
+
+			// 전체 화면 크기
+			int screenW = ::GetSystemMetrics(SM_CXSCREEN);
+			int screenH = ::GetSystemMetrics(SM_CYSCREEN);
+
+			// 클라이언트 영역이 전체화면이 되도록 보정
+			RECT rc = { 0, 0, screenW, screenH };
+			DWORD style = WS_OVERLAPPEDWINDOW;
+			DWORD exStyle = WS_EX_APPWINDOW;
+			::AdjustWindowRectEx(&rc, style, FALSE, exStyle);
+
+			// 다이얼로그에 크기 정보 전달
+			m_pDetailDlg->m_lastSize = CSize(rc.right - rc.left, rc.bottom - rc.top);
+
+			// 다이얼로그 생성
+			m_pDetailDlg->Create(IDD_DETAIL_DIALOG1, this);
+
+			// 보정된 위치/크기로 설정
+			m_pDetailDlg->SetWindowPos(
+				nullptr,
+				rc.left, rc.top,
+				rc.right - rc.left,
+				rc.bottom - rc.top,
+				SWP_NOZORDER | SWP_NOACTIVATE
+			);
+
+			m_pDetailDlg->ShowWindow(SW_SHOW);
+		}
+		
+		return TRUE;
+	}
+	return CDialogEx::PreTranslateMessage(pMsg);
 }
+
+void CMFCApplication2Dlg::OnToggleDetailDialog()
+{
+	if (m_pDetailDlg && ::IsWindow(m_pDetailDlg->GetSafeHwnd()))
+	{
+		// 이미 열려 있으면 닫기
+		m_pDetailDlg->DestroyWindow();
+		delete m_pDetailDlg;
+		m_pDetailDlg = nullptr;
+	}
+	else
+	{
+		// 새로 열기
+		m_pDetailDlg = new CDetailDialog();
+		m_pDetailDlg->Create(IDD_DETAIL_DIALOG1, this);  // 모달이 아닌 modeless
+		m_pDetailDlg->ShowWindow(SW_SHOW);
+	}
+}
+
+
+
+void CMFCApplication2Dlg::SetStatus(int panelIndex, int itemIndex, StatusType status)
+{
+	if (panelIndex < 0 || panelIndex >= PANEL_COUNT || itemIndex < 0 || itemIndex >= ITEM_COUNT)
+		return;
+
+	UINT ctrlId = STATUS_ID[panelIndex][itemIndex];
+	CColorStatic* pCtrl = (CColorStatic*)GetDlgItem(ctrlId);
+	if (pCtrl)
+	{
+		const StatusStyle& style = g_statusStyleMap[status];
+		pCtrl->SetWindowText(StatusTypeToString(status));
+		pCtrl->SetBkColor(style.bgColor);
+		pCtrl->SetTextColor(style.textColor);
+	}
+}
+
+void CMFCApplication2Dlg::ApplyResultTextToPanel(int panelIndex, const CString& resultText)
+{
+	if (panelIndex < 0 || panelIndex >= PANEL_COUNT)
+		return;
+
+	CStringArray tokens;
+	CString temp = resultText;
+	int pos = 0;
+
+	// CSV 파싱: "정전, 과열, 정전, 정상, 개"
+	while ((pos = temp.Find(_T(","))) != -1)
+	{
+		CString token = temp.Left(pos).Trim();
+		tokens.Add(token);
+		temp = temp.Mid(pos + 1);
+	}
+	tokens.Add(temp.Trim()); // 마지막 항목 추가
+
+	for (int itemIndex = 0; itemIndex < ITEM_COUNT && itemIndex < tokens.GetSize(); ++itemIndex)
+	{
+		const CString& text = tokens[itemIndex];
+
+		int ctrlId = STATUS_ID[panelIndex][itemIndex];
+		CColorStatic& ctrl = m_staticStatus[panelIndex][itemIndex];
+
+		// 텍스트 → StatusType 변환
+		StatusType type = StringToStatusType(text);
+
+		// 통합된 방식으로 한 번에 스타일 적용 및 invalidate 처리
+		ctrl.SetStatusType(type);
+
+		// 텍스트도 업데이트 (style.text가 아닌 실제 DB의 상태 표시를 유지하려면)
+		ctrl.SetWindowText(text);
+
+		ATLTRACE(_T("✅ StringToStatus: panelIndex=%d, itemIndex=%d, type=%d\n"), panelIndex, itemIndex, type);
+	
+	}
+}
+
 
 void CMFCApplication2Dlg::ToggleBlinking()
 {
-	for (int row = 0; row < 5; ++row)
+	for (int row = 0; row < PANEL_COUNT; ++row)
 	{
-		for (int col = 0; col < 10; ++col)
+		for (int col = 0; col < ITEM_COUNT; ++col)
 		{
 			StatusType type = m_statusValues[row][col];
-			if (type == STATUS_OVERHEAT || type == STATUS_HUMIDITY || type == STATUS_WORKING)
+
+			// 점멸 대상 상태
+			if (IsBlinkTarget(status))
 			{
 				m_blinkState[row][col] = !m_blinkState[row][col];
 				m_staticStatus[row][col].ShowWindow(m_blinkState[row][col] ? SW_SHOW : SW_HIDE);
+			}
+			else
+			{
+				// 점멸 대상이 아니면 항상 표시
+				m_staticStatus[row][col].ShowWindow(SW_SHOW);
+				m_blinkState[row][col] = false;
 			}
 		}
 	}
@@ -179,103 +545,279 @@ void CMFCApplication2Dlg::ToggleBlinking()
 
 void CMFCApplication2Dlg::ResizeControls()
 {
-	if (!::IsWindow(m_hWnd)) return;
+	ATLTRACE(_T("▶ ResizeControls called\n"));
 
-	CRect rect;
-	GetClientRect(&rect);
-	int dlgW = rect.Width();
-	int dlgH = rect.Height();
+	// 현재 클라이언트 크기 기준 비율 계산
+	CRect clientRect;
+	GetClientRect(&clientRect);
 
-	int margin = 10;
-	int titleHeight = dlgH * 0.1;        // 전체 높이의 10%
-	int subtitleHeight = dlgH * 0.08;
-	int labelWidth = dlgW * 0.12;
-	int gridWidth = dlgW - labelWidth - margin * 2;
-	int gridHeight = dlgH - titleHeight - subtitleHeight - margin * 3;
-	int cellWidth = gridWidth / 10;
-	int cellHeight = gridHeight / 5;
+	int clientWidth = clientRect.Width();
+	int clientHeight = clientRect.Height();
 
-	//  폰트 크기 재계산
-	int fontPoint = static_cast<int>(cellHeight * 1.5);  // 비례 폰트 크기
-	fontPoint = max(80, min(200, fontPoint));  // 너무 작거나 크게 제한
+	int baseWidth = m_baseSize.cx;
+	int baseHeight = m_baseSize.cy;
 
-	if (fontPoint != m_lastFontSize)
-	{
-		m_sharedFont.DeleteObject();
-		m_sharedFont.CreatePointFont(fontPoint, _T("맑은 고딕"));
-		m_lastFontSize = fontPoint;
-	}
+	double ratioX = (baseWidth > 0) ? (double)clientWidth / baseWidth : 1.0;
+	double ratioY = (baseHeight > 0) ? (double)clientHeight / baseHeight : 1.0;
 
-	// 타이틀 위치
-	CStatic* pTitle = (CStatic*)GetDlgItem(IDC_STATIC_TITLE);
-	if (pTitle && ::IsWindow(pTitle->GetSafeHwnd()))
-	{
-		pTitle->MoveWindow(margin, margin, dlgW - margin * 2, titleHeight);
-		pTitle->SetFont(&m_sharedFont);
-	}
 
-	// 배전반 제목
-	for (int col = 0; col < 10; ++col)
-	{
-		int x = labelWidth + margin + col * cellWidth;
-		int y = titleHeight + margin;
-		int width = cellWidth - 4;
-		int height = subtitleHeight - 4;
-	
-		if (::IsWindow(m_staticSubtitle[col].GetSafeHwnd()))
-		{
-			m_staticSubtitle[col].MoveWindow(x, y, width, height);
-			m_staticSubtitle[col].SetFont(&m_sharedFont);
+	ATLTRACE(_T("Client size: %d x %d | Base size: %d x %d\n"),
+		clientRect.Width(), clientRect.Height(), m_baseWidth, m_baseHeight);
+	ATLTRACE(_T("RatioX: %.3f, RatioY: %.3f\n"), ratioX, ratioY);
 
-		}
-		else
-		{
-			TRACE("Subtitle col %d has no HWND!\n", col);
-		}
-		//m_staticSubtitle[col].MoveWindow(x, titleHeight + margin, cellWidth - 4, subtitleHeight - 4);
-		//m_staticSubtitle[col].SetFont(&m_sharedFont);
+	// ===================== 폰트 스케일 적용 =====================
+	LOGFONT lf = { 0 };
+	m_scaledFont.DeleteObject();
+	//int baseFontSize = 90;  // 9pt 기준 (단위: 1/10 pt)
+	int baseFontSize = 9;  // 기본 폰트 크기 (pt)
+	int scaledFontSize = static_cast<int>(baseFontSize * ratioY);
+	// ✔️ 폰트 크기
+//	lf.lfHeight = -MulDiv(scaledFontSize, GetDeviceCaps(::GetDC(NULL), LOGPIXELSY), 72);
+	// pt → pixel 변환
+	lf.lfHeight = -MulDiv(scaledFontSize, GetDeviceCaps(::GetDC(NULL), LOGPIXELSY), 72);
 	
 
+	lf.lfWeight = FW_BOLD;  // ✅ 볼드체 지정
+	//m_scaledFont.CreatePointFont(scaledFontSize, _T("맑은 고딕"));
+	// ✔️ 폰트 이름 지정
+	_tcscpy_s(lf.lfFaceName, _T("맑은 고딕"));
+	m_scaledFont.CreateFontIndirect(&lf);
+	// ===================== STATUS 영역 =====================
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		for (int j = 0; j < ITEM_COUNT; ++j)
+		{
+			CWnd* pWnd = GetDlgItem(STATUS_ID[i][j]);
+			if (pWnd)
+			{
+				TRACE(_T("SetFont to STATUS_ID[%d][%d]\n"), i, j);
+				CRect origRect = m_origRects[i][j];
+				CRect newRect(
+					(int)(origRect.left * ratioX),
+					(int)(origRect.top * ratioY),
+					(int)(origRect.right * ratioX),
+					(int)(origRect.bottom * ratioY));
+				pWnd->MoveWindow(newRect);
+				pWnd->SetFont(&m_scaledFont);
+				pWnd->Invalidate();            // ✅ 적용된 내용 즉시 반영
+			}
+		}
 	}
 
-	// 항목명 + 상태값
-	for (int row = 0; row < 5; ++row)
+	// ===================== 서브타이틀 (배전반 번호) =====================
+	for (int i = 0; i < PANEL_COUNT; ++i)
 	{
-		int y = titleHeight + subtitleHeight + margin * 2 + row * cellHeight;
-
-		// 항목명
-		if (::IsWindow(m_staticItemLabel[row].GetSafeHwnd()))
+		CWnd* pWnd = GetDlgItem(SUBTITLE_ID[i]);
+		if (pWnd)
 		{
-			m_staticItemLabel[row].MoveWindow(margin, y, labelWidth - 4, cellHeight - 4);
-			m_staticItemLabel[row].SetFont(&m_sharedFont);
+			CRect origRect = m_origSubTitleRects[i];
+			CRect newRect(
+				(int)(origRect.left * ratioX),
+				(int)(origRect.top * ratioY),
+				(int)(origRect.right * ratioX),
+				(int)(origRect.bottom * ratioY));
+			pWnd->MoveWindow(newRect);
+			pWnd->SetFont(&m_scaledFont);
 		}
-		else
-		{
-			TRACE(" m_staticItemLabel[%d] has no HWND!\n", row);
-		}
+	}
 
-		for (int col = 0; col < 10; ++col)
+	// ===================== 항목명 (항목 설명: 전압, 온도 등) =====================
+	for (int j = 0; j < ITEM_COUNT; ++j)
+	{
+		CWnd* pWnd = GetDlgItem(ITEM_ID[j]);
+		if (pWnd)
 		{
-			if (::IsWindow(m_staticItemLabel[row].GetSafeHwnd()))
-			{
-				int x = labelWidth + margin + col * cellWidth;
-				m_staticStatus[row][col].MoveWindow(x, y, cellWidth - 4, cellHeight - 4);
-				m_staticStatus[row][col].SetFont(&m_sharedFont);
-			}
-			else
-			{
-				TRACE(" m_staticItemLabel[%d] has no HWND!\n", row);
-			}
+			CRect origRect = m_origItemRects[j];
+			CRect newRect(
+				(int)(origRect.left * ratioX),
+				(int)(origRect.top * ratioY),
+				(int)(origRect.right * ratioX),
+				(int)(origRect.bottom * ratioY));
+			pWnd->MoveWindow(newRect);
+			pWnd->SetFont(&m_scaledFont);
+		}
+	}
+
+	// ===================== 상단 정보 영역 (날짜, 타이틀, 버튼 등) =====================
+	const int topIDs[4] = { IDC_STATIC_DATETIME, IDC_STATIC_TITLE, IDC_BUTTON_SQLITE, IDC_BUTTON_DETAIL };
+
+	for (int i = 0; i < 4; ++i)
+	{
+		CWnd* pWnd = GetDlgItem(topIDs[i]);
+		if (pWnd)
+		{
+			CRect origRect = m_origTopRects[i];
+			CRect newRect(
+				(int)(origRect.left * ratioX),
+				(int)(origRect.top * ratioY),
+				(int)(origRect.right * ratioX),
+				(int)(origRect.bottom * ratioY));
+			pWnd->MoveWindow(newRect);
+			pWnd->SetFont(&m_scaledFont);
 		}
 	}
 }
+
+void CMFCApplication2Dlg::UpdatePanelStatus(int panelNo, const PanelData& data)
+{
+	TRACE(_T("🔄 UpdatePanelStatus 호출됨: panel %d\n"), panelNo);
+	StatusType newStatuses[ITEM_COUNT];
+
+	// 1~5개 항목 상태 판단
+	newStatuses[0] = DetermineVoltageStatusSimple(data);
+	newStatuses[1] = DetermineTemperatureStatusSimple(data);
+	newStatuses[2] = (data.humidity > HHumidityRef) ? STATUS_HUMIDITY_HIGH : STATUS_NORMAL;
+	newStatuses[3] = DetermineWorkStatusSimple(data);
+	newStatuses[4] = data.doorOpen ? STATUS_DOOR_OPEN : STATUS_DOOR_CLOSED;
+
+	// 6. UI 갱신
+	for (int item = 0; item < ITEM_COUNT; ++item)
+	{
+		StatusType newType = newStatuses[item];
+		StatusType& oldType = m_statusValues[panelNo][item];
+		//const StatusStyle& style = GetStatusStyle(newType); // 이 줄이 없거나 오류
+
+		/*if (newType != oldType)
+		{
+			oldType = newType;
+			m_statusText[panelNo][item] = StatusTypeToString(newType);
+			m_staticStatus[panelNo][item].SetStatusType(newType);  // ✅ 핵심
+		}
+		else
+		{
+			// 💡 상태가 같더라도 화면이 초기화되지 않았을 수 있음 → 다시 한 번 적용
+			m_staticStatus[panelNo][item].SetStatusType(newType);
+		}*/
+		HWND hwnd = m_staticStatus[panelNo][item].GetSafeHwnd();
+		TRACE(_T("▶ STATIC[%d][%d] HWND = 0x%08X\n"), panelNo, item, hwnd);
+
+		m_staticStatus[panelNo][item].SetStatusType(newStatuses[item]);
+		m_staticStatus[panelNo][item].SetBlink(IsBlinkTarget(newStatuses[item]));
+		//m_staticStatus[panelNo][item].SetBlink(IsBlinkTarget(newType));  // ✅ 점멸 여부 설정
+
+	}
+}
+
+
+void CMFCApplication2Dlg::ParseAndDisplayResultText(int panelIndex, const CString& resultText)
+{
+	CStringArray tokens;
+	if (resultText.IsEmpty()) {
+		TRACE(_T("[경고] resultText가 비어 있습니다. 분석 불가\n"));
+	}
+
+	SplitCString(resultText, _T(","), tokens);  // 콤마 기준 분리
+
+	for (int row = 0; row < ITEM_COUNT; ++row)
+	{
+		int ctrlId = STATUS_ID[panelIndex][row];  // ✅ 매핑 배열 사용
+
+		CString text;
+		if (row < tokens.GetSize())
+		{
+			text = tokens[row];
+			text.Trim();
+		}
+		else
+		{
+			text = _T("정상");
+		}
+
+		// ✅ 점멸 여부
+		m_blinkTarget[panelIndex][row] = (text != _T("정상") && text != _T("작업가능"));
+		m_blinkVisible[panelIndex][row] = true;
+
+		// ✅ 상태 적용 - 인덱스 순서 주의
+		StatusType type = StringToStatusType(text);
+		SetStatus(panelIndex, row, type);  // ✅ row가 첫 번째!
+	}
+}
+
+
+
+void CMFCApplication2Dlg::UpdateFromDetailData()
+{
+	if (m_pDetailDialog == nullptr) return;
+
+	//const auto& panelDataArray = m_pdetailDialog->GetPanelData();
+	const PanelData* pData = m_pDetailDialog->GetPanelDataArray();  // ✅ OK
+	for (int col = 0; col < PANEL_COUNT; ++col)
+	{
+		CString result = pData[col].resultText;  // ✅ 수정된 부분
+		TRACE(_T("Panel %d resultText: %s\n"), col + 1, result);  // ✅ 여기에 찍히는지 확인
+		UpdatePanelStatus(col, pData[col]);  // ✅ 직접 호출
+		//UpdateSummaryStatusDisplay();  // 여기에서 호출
+	}
+}
+
+
+void CMFCApplication2Dlg::ParseAndSetStatusValues(int panelIndex, const CString& resultText)
+{
+	TRACE(_T("▶ panel %d resultText = %s\n"), panelIndex + 1, resultText);
+	CStringArray tokens;
+	SplitCString(resultText, _T(","), tokens);  // 문자열을 콤마 기준으로 분리
+
+	for (int i = 0; i < ITEM_COUNT; ++i)
+	{
+		CString token;
+		if (i < tokens.GetSize())
+		{
+			token = tokens[i];
+			token.Trim();
+		}
+		else
+		{
+			token = _T("정상");
+		}
+
+		StatusType status = StringToStatusType(token);  // 문자열 → enum 매핑
+		m_statusValues[panelIndex][i] = status;         // [패널번호][항목] 형식
+
+		TRACE(_T("  - item %d token = %s → status = %d\n"), i, token, status);
+
+	}
+}
+
+
+
 
 
 void CMFCApplication2Dlg::OnSize(UINT nType, int cx, int cy)
 {
 	CDialogEx::OnSize(nType, cx, cy);
 
-	ResizeControls();
+	if (!m_hWnd) return; // 창이 완전히 생성되기 전에는 무시
+
+	// 현재 클라이언트 크기 가져오기
+	CRect clientRect;
+	GetClientRect(&clientRect);
+
+	int clientWidth = clientRect.Width();
+	int clientHeight = clientRect.Height();
+
+	int baseWidth = m_baseSize.cx;
+	int baseHeight = m_baseSize.cy;
+
+	// 👉 ratioY 계산
+	/*double ratioY = (baseHeight > 0) ? (double)clientHeight / baseHeight : 1.0;
+
+	// ===================== 폰트 스케일 적용 =====================
+	m_scaledFont.DeleteObject();
+
+	LOGFONT lf = { 0 };
+	int baseFontSize = 90;  // 9pt × 10
+	int scaledFontSize = static_cast<int>(baseFontSize * ratioY);
+
+	// 디바이스 DPI 기준 폰트 크기 계산
+	lf.lfHeight = -MulDiv(scaledFontSize, GetDeviceCaps(::GetDC(NULL), LOGPIXELSY), 72);
+	_tcscpy_s(lf.lfFaceName, _T("맑은 고딕"));
+	lf.lfWeight = FW_BOLD;  // ✅ 볼드체 지정
+
+	m_scaledFont.CreateFontIndirect(&lf);*/
+
+	if (m_hWnd) {
+		ResizeControls(); // 👈 꼭 필요!
+	}
 }
 
 void CMFCApplication2Dlg::OnSysCommand(UINT nID, LPARAM lParam)
@@ -318,6 +860,7 @@ void CMFCApplication2Dlg::OnPaint()
 	{
 		CDialogEx::OnPaint();
 	}
+
 }
 
 // 사용자가 최소화된 창을 끄는 동안에 커서가 표시되도록 시스템에서
@@ -329,36 +872,233 @@ HCURSOR CMFCApplication2Dlg::OnQueryDragIcon()
 
 void CMFCApplication2Dlg::OnTimer(UINT_PTR nIDEvent)
 {
-	if (nIDEvent == 1) {
-#ifdef _DEBUG
-		m_bleScanner.GenerateFakeData();  // 디버그 모드에서만 호출
-#endif
+	static bool bBlink = false;
 
-		auto list = m_bleScanner.GetLatestData();
-		for (const auto& data : list) {
-			m_db.InsertRawData(data.deviceName, data.macAddress, data.rawPayload, data.timestamp);
-			// 리스트에 추가 표시
+	
+	if (nIDEvent == TIMER_BLINK)
+	{
+		//ToggleBlinking();  // 점멸 상태 토글
+		for (int row = 0; row < PANEL_COUNT; ++row)
+		{
+			for (int col = 0; col < ITEM_COUNT; ++col)
+			{
+				m_staticStatus[row][col].ToggleBlink(); // ⚠️ 개별 객체가 알아서 점멸 여부 판단
+			}
 		}
 	}
+	if (nIDEvent == TIMER_DISPLAY)
+	{
+		UpdateFromDetailData();
+	}
+
 	CDialogEx::OnTimer(nIDEvent);
 }
 
 HBRUSH CMFCApplication2Dlg::OnCtlColor(CDC* pDC, CWnd* pWnd, UINT nCtlColor)
 {
-	HBRUSH hbr = CDialogEx::OnCtlColor(pDC, pWnd, nCtlColor);
-
-	for (int row = 0; row < 5; ++row)
+	if (nCtlColor == CTLCOLOR_STATIC)
 	{
-		for (int col = 0; col < 10; ++col)
+		for (int i = 0; i < PANEL_COUNT; ++i)
 		{
-			if (pWnd->GetSafeHwnd() == m_staticStatus[row][col].GetSafeHwnd())
+			for (int j = 0; j < ITEM_DETAIL_COUNT; ++j)
 			{
-				StatusType type = m_statusValues[row][col];
-				pDC->SetBkColor(m_statusStyles[type].bgColor);
-				pDC->SetTextColor(RGB(255, 255, 255));
-				return m_brushes[row][col];
+				if (pWnd->GetSafeHwnd() == m_staticStatus[i][j].GetSafeHwnd())
+				{
+					StatusType type = m_statusValues[i][j];
+
+					// 🔶 1. "알수없음" 또는 "미정" 상태는 무조건 회색 처리
+					if (type == STATUS_UNDEFINED)
+					{
+						pDC->SetBkMode(OPAQUE);
+						pDC->SetBkColor(GRAY_COLOR);
+						pDC->SetTextColor(RGB(0, 0, 0));
+
+						static CBrush grayBrush(GRAY_COLOR);
+						return (HBRUSH)grayBrush.GetSafeHandle();
+					}
+
+					// 🔷 2. 나머지 상태는 스타일 맵에서 색상 설정
+					auto it = g_statusStyleMap.find(type);
+					if (it != g_statusStyleMap.end())
+					{
+						const StatusStyle& style = it->second;
+
+						pDC->SetBkMode(OPAQUE);
+						pDC->SetBkColor(style.bgColor);
+
+						// ✅ 텍스트 깜빡임 처리
+						if (style.shouldBlink && !m_isBlinkOn)
+							pDC->SetTextColor(style.bgColor);  // 텍스트 안 보이게
+						else
+							pDC->SetTextColor(style.textColor);
+
+						// 브러시 반환
+						auto brushIt = g_statusBrushes.find(static_cast<int>(type));
+						if (brushIt != g_statusBrushes.end())
+						{
+							return (HBRUSH)brushIt->second->GetSafeHandle();
+						}
+					}
+					// 🔸 3. 스타일이 없는 경우 기본 설정
+					pDC->SetBkMode(OPAQUE);
+					pDC->SetBkColor(RGB(255, 255, 255)); // 흰색
+					pDC->SetTextColor(RGB(0, 0, 0));
+					static CBrush defaultBrush(RGB(255, 255, 255));
+					return (HBRUSH)defaultBrush.GetSafeHandle();
+				}
 			}
 		}
 	}
+
 	return CDialogEx::OnCtlColor(pDC, pWnd, nCtlColor);
 }
+
+
+void CMFCApplication2Dlg::OnBnClickedButtonDetail()
+{
+	if (!m_pDetailDialog)
+	{
+		m_pDetailDialog = new CDetailDialog;
+
+		if (!m_pDetailDialog->Create(IDD_DETAIL_DIALOG1, this))
+		{
+			AfxMessageBox(_T("상세정보 다이얼로그 생성 실패"));
+			delete m_pDetailDialog;
+			m_pDetailDialog = nullptr;
+			return;
+		}
+
+		m_pDetailDialog->ShowWindow(SW_SHOW);
+	}
+	else
+	{
+		m_pDetailDialog->ShowWindow(SW_SHOW); // 이미 생성된 경우만 보이게
+		m_pDetailDialog->SetForegroundWindow();
+	}
+
+	// ✅ 데이터 포인터 갱신
+	const PanelData* src = m_pDetailDialog->GetPanelDataArray();
+	if (src != nullptr)
+	{
+		memcpy(m_panelData, src, sizeof(PanelData) * PANEL_COUNT);
+	}
+	RefreshStatusBoard(); // 상황판 갱신
+}
+
+void CMFCApplication2Dlg::OnBnClickedButtonSqlite()
+{
+	// TODO: 여기에 컨트롤 알림 처리기 코드를 추가합니다.
+	CSQLiteDialog dlg;
+	if (dlg.DoModal() == IDOK)
+	{
+		AfxMessageBox(_T("SQLite 설정 완료"));
+	}
+}
+
+LRESULT CMFCApplication2Dlg::OnDetailDialogClosed(WPARAM wParam, LPARAM lParam)
+{
+	TRACE(_T("✅ 상세정보 다이얼로그가 닫혔습니다\n"));
+	m_pDetailDialog = nullptr;
+	return 0; 
+}
+
+
+
+/*void CMFCApplication2Dlg::SplitCString(const CString& str, const CString& delimiter, CStringArray& outArray)
+{
+	int start = 0;
+	int end = 0;
+	while ((end = str.Find(delimiter, start)) != -1)
+	{
+		CString token = str.Mid(start, end - start).Trim();
+		outArray.Add(token);
+		start = end + delimiter.GetLength();
+	}
+	CString lastToken = str.Mid(start).Trim();
+	if (!lastToken.IsEmpty())
+		outArray.Add(lastToken);
+}
+*/
+void CMFCApplication2Dlg::SetStatusStyle(int controlId, StatusType type)
+{
+	auto it = g_statusStyleMap.find(type);
+	if (it != g_statusStyleMap.end())
+	{
+		const StatusStyle& style = it->second;
+
+		CWnd* pWnd = GetDlgItem(controlId);
+		if (pWnd != nullptr)
+		{
+			CColorStatic* pStatic = dynamic_cast<CColorStatic*>(pWnd);
+			if (pStatic)
+			{
+				TRACE(_T("🎯 CColorStatic 캐스팅 성공: id=%d\n"), controlId);
+				pStatic->SetText(style.text);
+				pStatic->SetTextColor(style.textColor);
+				pStatic->SetBkColor(style.bgColor);
+				//pStatic->SetBlink(style.shouldBlink);
+			}
+			else
+			{
+				// fallback: 기본 텍스트만 설정
+				TRACE(_T("⚠️ 캐스팅 실패: id=%d\n"), controlId);
+				pWnd->SetWindowText(style.text);
+			}
+		}
+	}
+}
+
+
+ 
+
+StatusType CMFCApplication2Dlg::StringToStatusType(const CString& text)
+{
+	for (const auto& pair : g_statusStyleMap)
+	{
+		if (pair.second.text == text)
+			return pair.first;
+	}
+	return STATUS_UNDEFINED;
+}
+
+
+void CMFCApplication2Dlg::UpdateSummaryStatusDisplay()
+{
+	for (int i = 0; i < PANEL_COUNT; ++i)
+	{
+		for (int j = 0; j < ITEM_COUNT; ++j)
+		{
+			StatusType type = m_statusValues[i][j];  // ✅ 변경
+			const StatusStyle& style = GetStatusStyle(type);
+			m_staticStatus[i][j].SetWindowText(style.text);
+			m_staticStatus[i][j].SetBkColor(style.bgColor);
+			m_staticStatus[i][j].SetTextColor(style.textColor);
+			TRACE(_T("[SetBkColor] panel=%d, item=%d, newColor=0x%06X\n"), i, j, style.bgColor);
+
+			TRACE(_T("**UpdateSummaryStatusDisplay: panel %d, item %d = %s\n"),
+				i, j, style.text);
+
+		}
+	}
+}
+
+
+bool CMFCApplication2Dlg::ShouldBlink(const StatusType statusArray[ITEM_COUNT])
+{
+	// 예외 조건: 정전 + 도어 열림 → 작업중 상태는 점멸 제외
+	if (statusArray[0] == STATUS_ALL_OFF &&
+		statusArray[4] == STATUS_DOOR_OPEN)
+	{
+		return false;
+	}
+
+	// 하나라도 STATUS_NORMAL이 아니면 점멸
+	for (int i = 0; i < ITEM_COUNT; ++i)
+	{
+		if (statusArray[i] != STATUS_NORMAL)
+			return true;
+	}
+
+	return false;
+}
+

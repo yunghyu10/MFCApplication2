@@ -1,0 +1,75 @@
+﻿  pch.cpp
+  CBLEScanner.cpp
+  ColorStatic.cpp
+  CommonUtil.cpp
+  CSQLiteDialog.cpp
+  CSQLiteManager.cpp
+  DetailDialog.cpp
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(947,23): warning C5055: 연산자 '<': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(954,23): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(961,23): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(966,19): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(970,20): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1235,45): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1235,83): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1235,121): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1240,40): warning C5055: 연산자 '<': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1240,83): warning C5055: 연산자 '<': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1240,126): warning C5055: 연산자 '<': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1251,44): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1251,80): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1251,116): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1252,45): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1252,84): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1252,123): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+D:\Project\TheOneEco\MFCApplication2\DetailDialog.cpp(1261,31): warning C5055: 연산자 '>': 열거형과 부동 소수점 형식 간에 사용되지 않음
+  (소스 파일 '/DetailDialog.cpp'을(를) 컴파일하는 중)
+  
+  MFCApplication2.cpp
+  MFCApplication2Dlg.cpp
+  SQLite.cpp
+  StatusDefs.cpp
+  Utils.cpp
+D:\Project\TheOneEco\MFCApplication2\Utils.cpp(18,15): warning C4244: '초기화 중': 'INT_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 '/Utils.cpp'을(를) 컴파일하는 중)
+  
+  sqlite3.c
+  코드를 생성하고 있습니다.
+  Previous IPDB not found, fall back to full compilation.
+  All 2903 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  코드를 생성했습니다.
+  MFCApplication2.vcxproj -> D:\Project\TheOneEco\MFCApplication2\x64\Release\MFCApplication2.exe

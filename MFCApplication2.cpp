@@ -73,7 +73,7 @@ BOOL CMFCApplication2App::InitInstance()
 	// 적절한 내용으로 수정해야 합니다.
 	SetRegistryKey(_T("로컬 애플리케이션 마법사에서 생성된 애플리케이션"));
 
-	CMFCApplication2Dlg dlg;
+	CMFCApplication2Dlg dlg(nullptr);
 	m_pMainWnd = &dlg;
 	INT_PTR nResponse = dlg.DoModal();
 	if (nResponse == IDOK)

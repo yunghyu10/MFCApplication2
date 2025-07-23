@@ -1,19 +1,32 @@
 
-# Visual Studio 환경 관련 폴더/파일 무시
+# ================================
+# Visual Studio 환경 관련
+# ================================
 .vs/
 *.suo
 *.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.cache
 *.aps
 *.ncb
-*.VC.db
-*.opendb
 
-# 빌드 결과물 무시
+# ================================
+# 빌드 결과물
+# ================================
+[Bb]in/
+[Oo]bj/
 x64/
 Debug/
 Release/
 *.obj
 *.exe
+*.dll
+*.lib
+*.exp
 *.ilk
 *.pdb
 *.idb
@@ -21,6 +34,20 @@ Release/
 *.tlog
 *.ipch
 
-# 기타
+# ================================
+# DB 및 기타
+# ================================
 *.sqlite
 *.db
+*.bak
+*.tmp
+*.sdf
+
+# ================================
+# 시스템 파일
+# ================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.swp
