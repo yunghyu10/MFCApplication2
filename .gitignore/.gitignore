@@ -1,21 +1,23 @@
-
 # ================================
-# Visual Studio 환경 관련
+# Visual Studio
 # ================================
 .vs/
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
-*.VC.db
-*.VC.VC.opendb
+*.rsuser
+
+# VS 데이터베이스/인덱스
+*.VC.db*
 *.opendb
-*.cache
-*.aps
-*.ncb
+*.vsidx
+Browse.VC.db*
+ipch/
+*.ipch
 
 # ================================
-# 빌드 결과물
+# Build Artifacts
 # ================================
 [Bb]in/
 [Oo]bj/
@@ -30,24 +32,35 @@ Release/
 *.ilk
 *.pdb
 *.idb
-*.log
+*.iobj
+*.ipdb
+*.pch
 *.tlog
-*.ipch
+*.log
 
 # ================================
-# DB 및 기타
+# SQLite / DB
 # ================================
 *.sqlite
 *.db
+*.db-shm
+*.db-wal
+*.db-journal
 *.bak
 *.tmp
 *.sdf
 
 # ================================
-# 시스템 파일
+# System
 # ================================
 .DS_Store
 Thumbs.db
 ehthumbs.db
 desktop.ini
 *.swp
+
+# ================================
+# Archives (스냅샷 zip 제외)
+# ================================
+*.zip
+
