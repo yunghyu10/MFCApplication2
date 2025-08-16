@@ -83,7 +83,7 @@ void CSQLiteDialog::InsertTestDataForScenario(int scenarioIndex)
   //      data.timestamp = CTime::GetCurrentTime().Format(_T("%Y-%m-%d %H:%M:%S"));
 
         // 기본 정상값 초기화
-        data.voltL1 = data.voltL2 = data.voltL3 = 220;
+        data.voltL1 = data.voltL2 = data.voltL3 = g_config.VoltageRef;
         data.tempL1 = data.tempL2 = data.tempL3 = 40;
         data.humidity = 40;
         data.panelInT = 30;
@@ -132,21 +132,22 @@ void CSQLiteDialog::InsertTestDataForScenario(int scenarioIndex)
             //return;
             continue;
         }
-        sqlite3_exec(m_db.GetHandle(), "COMMIT;", nullptr, nullptr, nullptr);
+       
     }
-
+    sqlite3_exec(m_db.GetHandle(), "COMMIT;", nullptr, nullptr, nullptr);
     AfxMessageBox(_T("10개 판넬에 시험 데이터가 저장되었습니다."));
+       
 }
 
 void CSQLiteDialog::AnalyzePanelStatus(PanelData& data)
 {
-        const float VoltageRef = 220.0f;
-        const float LowVoltageThreshold = VoltageRef - 10.0f;
-        const float FaultThreshold = 1.0f;      // 결상 판정
-        const float OverheatThreshold = 80.0f;  // 과열 기준
-        const float TempRiseThreshold = 15.0f;  // 급상승 기준
-        const float HumidThreshold = 80.0f;     // 과습 기준
-        const float InTempThreshold = 60.0f;    // 내부 고온 기준
+        const float VoltageRef = g_config.VoltageRef;
+        const float LowVoltageThreshold = g_config.VoltageRef - g_config.VoltageLowDelta;
+        const float FaultThreshold = LowVoltageThreshold;      // 결상 판정
+        const float OverheatThreshold = g_config.HTempRef;  // 과열 기준
+        const float TempRiseThreshold = g_config.TmpHRiseRef;  // 급상승 기준
+        const float HumidThreshold = g_config.HHumidityRef;     // 과습 기준
+        const float InTempThreshold = g_config.InTmpRef;    // 내부 고온 기준
 
         std::vector<CString> results;
 
@@ -348,6 +349,28 @@ BOOL CSQLiteDialog::OnInitDialog()
         pCombo->AddString(_T("14. 작업 중 (정전 + 도어 개방)"));
         pCombo->SetCurSel(0); // 기본 선택
     }
+    CSQLiteManager& mgr = CSQLiteManager::GetInstance();
+    CString dbPath = _T("D:\\Project\\TheOneEco\\MFCApplication2\\panelData.db");
+
+    if (!mgr.OpenDatabase(dbPath))
+    {
+        AfxMessageBox(_T("DB 열기 실패"));
+        return FALSE;
+    }
+ 
+    sqlite3* db = CSQLiteManager::GetInstance().GetDB();
+    CString emsg;
+    if (!LoadConfig(db, g_config, &emsg)) {
+        if (emsg.IsEmpty()) emsg = L"[Config] 설정값 로드 실패";
+        AfxMessageBox(emsg);
+        return FALSE; // 또는 적절히 중단
+    }
+    emsg.Format(_T("VoltRef=%.1f\nLowDelta=%.1f\nLowLimit=%.1f\nUnderRef=%.1f"),
+        g_config.VoltageRef,
+        g_config.VoltageLowDelta,
+        g_config.VoltageLowLimit,
+        UnderVoltRef()); // 헬퍼 있으면
+    AfxMessageBox(emsg);
 
     return TRUE;
 }

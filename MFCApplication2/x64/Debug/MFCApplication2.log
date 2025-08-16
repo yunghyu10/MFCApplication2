@@ -1,2 +1,8 @@
-﻿  CSQLiteDialog.cpp
+﻿  CommonUtil.cpp
+  MFCApplication2Dlg.cpp
+  Utils.cpp
+D:\Project\TheOneEco\MFCApplication2\Utils.cpp(18,15): warning C4244: '초기화 중': 'INT_PTR'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  (소스 파일 '/Utils.cpp'을(를) 컴파일하는 중)
+  
+  코드를 생성하고 있습니다...
   MFCApplication2.vcxproj -> D:\Project\TheOneEco\MFCApplication2\x64\Debug\MFCApplication2.exe

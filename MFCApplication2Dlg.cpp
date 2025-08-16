@@ -666,7 +666,7 @@ void CMFCApplication2Dlg::UpdatePanelStatus(int panelNo, const PanelData& data)
 	// 1~5개 항목 상태 판단
 	newStatuses[0] = DetermineVoltageStatusSimple(data);
 	newStatuses[1] = DetermineTemperatureStatusSimple(data);
-	newStatuses[2] = (data.humidity > HHumidityRef) ? STATUS_HUMIDITY_HIGH : STATUS_NORMAL;
+	newStatuses[2] = (data.humidity > g_config.HHumidityRef) ? STATUS_HUMIDITY_HIGH : STATUS_NORMAL;
 	newStatuses[3] = DetermineWorkStatusSimple(data);
 	newStatuses[4] = data.doorOpen ? STATUS_DOOR_OPEN : STATUS_DOOR_CLOSED;
 

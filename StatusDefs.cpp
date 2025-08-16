@@ -249,9 +249,9 @@ StatusType DetermineVoltageStatusSimple(const PanelData& data)
     int zeroCount = 0;
     int underCount = 0;
 
-    if (data.voltL1 == 0) zeroCount++; else if (data.voltL1 < VoltageRef - 10) underCount++;
-    if (data.voltL2 == 0) zeroCount++; else if (data.voltL2 < VoltageRef - 10) underCount++;
-    if (data.voltL3 == 0) zeroCount++; else if (data.voltL3 < VoltageRef - 10) underCount++;
+    if (data.voltL1 == 0) zeroCount++; else if (data.voltL1 <= g_config.VoltageLowLimit) underCount++;
+    if (data.voltL2 == 0) zeroCount++; else if (data.voltL2 <= g_config.VoltageLowLimit ) underCount++;
+    if (data.voltL3 == 0) zeroCount++; else if (data.voltL3 <= g_config.VoltageLowLimit ) underCount++;
 
     StatusType result;
     if (zeroCount == 3) result =  STATUS_ALL_OFF;
@@ -268,13 +268,13 @@ StatusType DetermineTemperatureStatusSimple(const PanelData& data)
         data.tempL1, data.tempL2, data.tempL3);
     TRACE(_T("⬆️ [상승율] TriseL1=%.1f, TriseL2=%.1f, TriseL3=%.1f\n"),
         data.TriseL1, data.TriseL2, data.TriseL3);
-    if (data.tempL1 > HTempRef || data.tempL2 > HTempRef || data.tempL3 > HTempRef)
+    if (data.tempL1 > g_config.HTempRef || data.tempL2 > g_config.HTempRef || data.tempL3 > g_config.HTempRef)
         result = STATUS_OVERHEAT;
-    else if (data.TriseL1 > TmpHRiseRef)
+    else if (data.TriseL1 > g_config.TmpHRiseRef)
         result = STATUS_L1_RISE_FAST;
-    else if (data.TriseL2 > TmpHRiseRef)
+    else if (data.TriseL2 > g_config.TmpHRiseRef)
         result = STATUS_L2_RISE_FAST;
-    else if (data.TriseL3 > TmpHRiseRef)
+    else if (data.TriseL3 > g_config.TmpHRiseRef)
         result = STATUS_L3_RISE_FAST;
     else
         result = STATUS_NORMAL;

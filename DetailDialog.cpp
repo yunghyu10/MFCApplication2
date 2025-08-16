@@ -2,6 +2,7 @@
 //
 
 #include "pch.h"
+#include "ConfigGlobals.h"
 #include "MFCApplication2.h"
 #include "afxdialogex.h"
 #include "DetailDialog.h"
@@ -14,6 +15,7 @@
 #include "StatusDefs.h"
 #include "PanelDataStruct.h"
 #include "Utils.h"
+#include "ConfigUtils.h"
 
 
 
@@ -86,15 +88,15 @@ void CDetailDialog::UpdatePanelRawDataDisplay()
             double value = (item < raw.size()) ? raw[item] : 0;
 
             if (item == 0 || item == 1 || item == 2) // L1~L3 전압
-                isAbnormal = (value == 0 || value < VoltageRef - 10);
+                isAbnormal = (value == 0 || value < g_config.VoltageRef - g_config.VoltageLowDelta);
             else if (item == 3 || item == 4 || item == 5) // 온도
-                isAbnormal = (value > HTempRef);
+                isAbnormal = (value > g_config.HTempRef);
             else if (item == 6 || item == 7 || item == 8) // 온도 상승률
-                isAbnormal = (value > TmpHRiseRef);
+                isAbnormal = (value > g_config.TmpHRiseRef);
             else if (item == 9) // 습도
-                isAbnormal = (value > HHumidityRef);
+                isAbnormal = (value > g_config.HHumidityRef);
             else if (item == 10) // 내부 온도
-                isAbnormal = (value > InTmpRef);
+                isAbnormal = (value > g_config.InTmpRef);
 
             // ✅ 텍스트 색상 저장
             m_textColors[panel][item] = isAbnormal ? RGB(255, 0, 0) : RGB(0, 0, 0);
@@ -455,12 +457,32 @@ BOOL CDetailDialog::OnInitDialog()
 
  //   UpdateStatusFromDB();
  //   AnalyzeAndUpdateMainDlg();
+    //CSQLiteManager mgr;
+    CSQLiteManager& mgr = CSQLiteManager::GetInstance();
     CString dbPath = _T("D:\\Project\\TheOneEco\\MFCApplication2\\panelData.db");
-    if (!CSQLiteManager::GetInstance().OpenDatabase(dbPath))
+    if (!mgr.OpenDatabase(dbPath))
     {
         AfxMessageBox(_T("DB 열기 실패"));
         return FALSE;
     }
+    sqlite3* db = mgr.GetDB();
+    if (!db) {
+        AfxMessageBox(L"DB 핸들이 NULL입니다.");
+        return FALSE;
+    }
+ 
+    CString emsg;
+    if (!LoadConfig(db, g_config, &emsg)) {
+        if (emsg.IsEmpty()) emsg = L"[Config] 설정값 로드 실패";
+        AfxMessageBox(emsg);
+        return FALSE; // 또는 적절히 중단
+    }
+    emsg.Format(_T("VoltRef=%.1f\nLowDelta=%.1f\nLowLimit=%.1f\nUnderRef=%.1f"),
+        g_config.VoltageRef,
+        g_config.VoltageLowDelta,
+        g_config.VoltageLowLimit,
+        UnderVoltRef()); // 헬퍼 있으면
+    AfxMessageBox(emsg);
     UpdatePanelRawDataDisplay();  // ✅ 상세정보판에 rawValues 표시용
 
     pCtrl = (CColorStatic*)GetDlgItem(IDC_STATIC_STATUS110);  // 리소스 ID는 예시입니다.
@@ -495,9 +517,9 @@ CString CDetailDialog::AnalyzePanelData(const PanelData& data)
 
         // 1. 전압 상태 분석
         int zeroCount = 0, underCount = 0;
-        if (values[0] == 0) zeroCount++; else if (values[0] < VoltageRef - 10) underCount++;
-        if (values[1] == 0) zeroCount++; else if (values[1] < VoltageRef - 10) underCount++;
-        if (values[2] == 0) zeroCount++; else if (values[2] < VoltageRef - 10) underCount++;
+        if (values[0] == 0) zeroCount++; else if (values[0] < g_config.VoltageRef - g_config.VoltageLowDelta) underCount++;
+        if (values[1] == 0) zeroCount++; else if (values[1] < g_config.VoltageRef - g_config.VoltageLowDelta) underCount++;
+        if (values[2] == 0) zeroCount++; else if (values[2] < g_config.VoltageRef - g_config.VoltageLowDelta) underCount++;
 
         if (zeroCount == 3)
             result += _T("정전, ");
@@ -512,18 +534,18 @@ CString CDetailDialog::AnalyzePanelData(const PanelData& data)
         bool isOverheat = false;
         for (int i = 3; i <= 5; ++i)
         {
-            if (values[i] > HTempRef)
+            if (values[i] > g_config.HTempRef)
                 isOverheat = true;
         }
         if (isOverheat)
             result += _T("과열, ");
-        else if (values[6] > TmpHRiseRef || values[7] > TmpHRiseRef || values[8] > TmpHRiseRef)
+        else if (values[6] > g_config.TmpHRiseRef || values[7] > g_config.TmpHRiseRef || values[8] > g_config.TmpHRiseRef)
             result += _T("급상승, ");
         else
             result += _T("정상, ");
 
         // 3. 습도
-        result += (values[9] > HHumidityRef) ? _T("과습, ") : _T("정상, ");
+        result += (values[9] > g_config.HHumidityRef) ? _T("과습, ") : _T("정상, ");
 
         // 4. 작업 여부
         bool isAllOff = (zeroCount == 3);
@@ -916,22 +938,22 @@ CString CDetailDialog::GetPanelStatusDetail(const std::vector<double>& data)
         voltageStatus = _T("정전");
     else if (V1 == 0 || V2 == 0 || V3 == 0)
         voltageStatus = _T("결상");
-    else if (V1 < VoltageRef - 10 && V2 < VoltageRef - 10 && V3 < VoltageRef - 10)
+    else if (V1 < g_config.VoltageRef - g_config.VoltageLowDelta && V2 < g_config.VoltageRef - g_config.VoltageLowDelta && V3 < g_config.VoltageRef - g_config.VoltageLowDelta)
         voltageStatus = _T("부족전압");
     else
         voltageStatus = _T("통전");
 
     double T1 = data[3], T2 = data[4], T3 = data[5];
-    CString tempStatus = (T1 > HTempRef || T2 > HTempRef || T3 > HTempRef) ? _T("과열") : _T("정상");
+    CString tempStatus = (T1 > g_config.HTempRef || T2 > g_config.HTempRef || T3 > g_config.HTempRef) ? _T("과열") : _T("정상");
 
     double R1 = data[6], R2 = data[7], R3 = data[8];
-    CString riseStatus = (R1 > TmpHRiseRef || R2 > TmpHRiseRef || R3 > TmpHRiseRef) ? _T("급상승") : _T("정상");
+    CString riseStatus = (R1 > g_config.TmpHRiseRef || R2 > g_config.TmpHRiseRef || R3 > g_config.TmpHRiseRef) ? _T("급상승") : _T("정상");
 
     double humidity = data[9];
-    CString humidityStatus = (humidity > HHumidityRef) ? _T("과습") : _T("정상");
+    CString humidityStatus = (humidity > g_config.HHumidityRef) ? _T("과습") : _T("정상");
 
     double inTemp = data[10];
-    CString inTempStatus = (inTemp > InTmpRef) ? _T("고온") : _T("정상");
+    CString inTempStatus = (inTemp > g_config.InTmpRef) ? _T("고온") : _T("정상");
 
     result.Format(_T("전압:%s, 온도:%s, 상승율:%s, 습도:%s, 내온도:%s"),
         voltageStatus, tempStatus, riseStatus, humidityStatus, inTempStatus);
@@ -944,30 +966,30 @@ CString CDetailDialog::GetFinalPanelStatus(const std::array<StatusType, ITEM_DET
     // data[0~2] : 전압 L1, L2, L3
     for (int i = 0; i < 3; ++i)
     {
-        if (values[i] < VoltageRef - 10.0)
+        if (values[i] <= g_config.VoltageLowLimit)
             return _T("주의: 전압 부족");
     }
 
     // data[3~5] : 온도 L1, L2, L3
     for (int i = 3; i < 6; ++i)
     {
-        if (values[i] > HTempRef)
+        if (values[i] > g_config.HTempRef)
             return _T("주의: 과열");
     }
 
     // data[6~8] : 온도 상승률
     for (int i = 6; i < 9; ++i)
     {
-        if (values[i] > TmpHRiseRef)
+        if (values[i] > g_config.TmpHRiseRef)
             return _T("주의: 온도 급상승");
     }
 
     // data[9] : 습도
-    if (values[9] > HHumidityRef)
+    if (values[9] > g_config.HHumidityRef)
         return _T("주의: 과습");
 
     // data[10] : 내부 온도
-    if (values[10] > InTmpRef)
+    if (values[10] > g_config.InTmpRef)
         return _T("주의: 내부 고온");
 
     return _T("정상");
@@ -1232,12 +1254,12 @@ CString CDetailDialog::GenerateResultText(const PanelData& data)
     CStringList resultList;
 
     // ① 전압 판단
-    bool isPowerOn = (data.summaryStatus[0] > VoltageRef && data.summaryStatus[1] > VoltageRef && data.summaryStatus[2] > VoltageRef);
+    bool isPowerOn = (data.summaryStatus[0] > g_config.VoltageRef && data.summaryStatus[1] > g_config.VoltageRef && data.summaryStatus[2] > g_config.VoltageRef);
     if (!isPowerOn)
     {
         if (data.summaryStatus[0] == 0 || data.summaryStatus[1] == 0 || data.summaryStatus[2] == 0)
             resultList.AddTail(_T("정전"));
-        else if (data.summaryStatus[0] < VoltageRef - 10 || data.summaryStatus[1] < VoltageRef - 10 || data.summaryStatus[2] < VoltageRef - 10)
+        else if (data.summaryStatus[0] < g_config.VoltageRef - g_config.VoltageLowDelta || data.summaryStatus[1] < g_config.VoltageRef - g_config.VoltageLowDelta || data.summaryStatus[2] < g_config.VoltageRef - g_config.VoltageLowDelta)
             resultList.AddTail(_T("전압부족"));
         else
             resultList.AddTail(_T("결상"));
@@ -1248,8 +1270,8 @@ CString CDetailDialog::GenerateResultText(const PanelData& data)
     }
 
     // ② 온도 판단
-    bool overheat = (data.summaryStatus[3] > HTempRef || data.summaryStatus[4] > HTempRef || data.summaryStatus[5] > HTempRef);
-    bool rapidRise = (data.summaryStatus[6] > TmpHRiseRef || data.summaryStatus[7] > TmpHRiseRef || data.summaryStatus[8] > TmpHRiseRef);
+    bool overheat = (data.summaryStatus[3] > g_config.HTempRef || data.summaryStatus[4] > g_config.HTempRef || data.summaryStatus[5] > g_config.HTempRef);
+    bool rapidRise = (data.summaryStatus[6] > g_config.TmpHRiseRef || data.summaryStatus[7] > g_config.TmpHRiseRef || data.summaryStatus[8] > g_config.TmpHRiseRef);
     if (overheat)
         resultList.AddTail(_T("과열"));
     else if (rapidRise)
@@ -1258,7 +1280,7 @@ CString CDetailDialog::GenerateResultText(const PanelData& data)
         resultList.AddTail(_T("정상"));
 
     // ③ 습도 판단
-    if (data.summaryStatus[9] > HHumidityRef)
+    if (data.summaryStatus[9] > g_config.HHumidityRef)
         resultList.AddTail(_T("과습"));
     else
         resultList.AddTail(_T("정상"));

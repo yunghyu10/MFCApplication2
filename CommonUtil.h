@@ -13,6 +13,7 @@
 #include <utility>   // std::pair
 #include <array>     // std::array
 #include "PanelDataStruct.h"
+#include "ConfigGlobals.h"  // g_config
 
 #define NUM_PANELS 10
 #define NUM_ITEMS_PER_PANEL 11
@@ -33,12 +34,12 @@
 #define IDC_STATIC_ITEM19 1178
 #define IDC_STATIC_ITEM20 1179
 
-const double VoltageRef =    220.0;	//전압기준값
-const double HTempRef   =    60.0;  // 과열 기준 온도
-const double TmpHRiseRef =   10.0;   // 급 상승 기준
-const double HHumidityRef=   80.0;   // 과습 기준 습도
-const double InTmpRef    =   50.0;   // 내부온도 기준
-const double VoltageLowLimit = VoltageRef - 10.0;
+const double VoltageRef =   g_config.VoltageRef;	//전압기준값
+const double HTempRef   =    g_config.HTempRef;  // 과열 기준 온도
+const double TmpHRiseRef =   g_config.TmpHRiseRef;   // 급 상승 기준
+const double HHumidityRef=   g_config.HHumidityRef;   // 과습 기준 습도
+const double InTmpRef    =   g_config.InTmpRef;   // 내부온도 기준
+const double VoltageLowLimit = g_config.VoltageLowLimit;
 
 std::vector<double> ParseSensorData(const CString& data);
 

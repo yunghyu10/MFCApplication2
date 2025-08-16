@@ -2,7 +2,8 @@
 #include"PanelDataStruct.h"
 #include "afxdialogex.h"
 #include "CSQLiteManager.h"
-
+#include "ConfigGlobals.h"
+#include "ConfigUtils.h"
 
 // CSQLiteDialog 대화 상자
 

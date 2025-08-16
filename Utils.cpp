@@ -68,7 +68,7 @@ StatusType AnalyzeHumidity(const PanelRawData& rawData)
     if (v.size() <= 9)
         return STATUS_NORMAL;
 
-    return (v[9] >= HHumidityRef) ? STATUS_HUMIDITY_HIGH : STATUS_NORMAL;
+    return (v[9] >= g_config.HHumidityRef) ? STATUS_HUMIDITY_HIGH : STATUS_NORMAL;
 }
 
 StatusType AnalyzeWorkStatus(const PanelRawData& rawData)

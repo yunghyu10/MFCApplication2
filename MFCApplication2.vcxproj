@@ -203,6 +203,9 @@
     <ClInclude Include="CBLEScanner.h" />
     <ClInclude Include="ColorStatic.h" />
     <ClInclude Include="CommonUtil.h" />
+    <ClInclude Include="Config.h" />
+    <ClInclude Include="ConfigGlobals.h" />
+    <ClInclude Include="ConfigUtils.h" />
     <ClInclude Include="CSQLiteDialog.h" />
     <ClInclude Include="DetailDialog.h" />
     <ClInclude Include="framework.h" />
@@ -221,6 +224,8 @@
     <ClCompile Include="CBLEScanner.cpp" />
     <ClCompile Include="ColorStatic.cpp" />
     <ClCompile Include="CommonUtil.cpp" />
+    <ClCompile Include="ConfigGlobals.cpp" />
+    <ClCompile Include="ConfigUtils.cpp" />
     <ClCompile Include="CSQLiteDialog.cpp" />
     <ClCompile Include="CSQLiteManager.cpp" />
     <ClCompile Include="DetailDialog.cpp" />

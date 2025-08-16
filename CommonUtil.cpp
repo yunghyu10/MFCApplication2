@@ -95,7 +95,7 @@ std::pair<std::array<StatusType, ITEM_DETAIL_COUNT>, CString> AnalyzePanelDataWi
         statusArray[1] = AnalyzeTemperatureStatusDetailed(t1, t2, t3, tr1, tr2, tr3, tokens);
 
         // 3. 습도
-        if (humidity > HHumidityRef) {
+        if (humidity > g_config.HHumidityRef) {
             tokens.Add(_T("과습"));
             statusArray[2] = STATUS_HUMIDITY_HIGH;
         }
@@ -244,15 +244,15 @@ StatusType AnalyzeVoltageStatusDetailed(double v1, double v2, double v3, CString
 
     // L1
     if (v1 == 0) { tokens.Add(_T("L1 결상")); zeroCount++; }
-    else if (v1 < VoltageRef - 10) { tokens.Add(_T("L1 전압부족")); underCount++; }
+    else if (v1 <= g_config.VoltageLowLimit) { tokens.Add(_T("L1 전압부족")); underCount++; }
 
     // L2
     if (v2 == 0) { tokens.Add(_T("L2 결상")); zeroCount++; }
-    else if (v2 < VoltageRef - 10) { tokens.Add(_T("L2 전압부족")); underCount++; }
+    else if (v2 <= g_config.VoltageLowLimit ) { tokens.Add(_T("L2 전압부족")); underCount++; }
 
     // L3
     if (v3 == 0) { tokens.Add(_T("L3 결상")); zeroCount++; }
-    else if (v3 < VoltageRef - 10) { tokens.Add(_T("L3 전압부족")); underCount++; }
+    else if (v3 <= g_config.VoltageLowLimit) { tokens.Add(_T("L3 전압부족")); underCount++; }
 
     // 요약 상태 판단
     if (zeroCount == 3) {
@@ -278,14 +278,14 @@ StatusType AnalyzeTemperatureStatusDetailed(double t1, double t2, double t3, dou
     bool riseFast = false;
 
     // 과열
-    if (t1 > HTempRef) { tokens.Add(_T("L1 과열")); overheat = true; }
-    if (t2 > HTempRef) { tokens.Add(_T("L2 과열")); overheat = true; }
-    if (t3 > HTempRef) { tokens.Add(_T("L3 과열")); overheat = true; }
+    if (t1 > g_config.HTempRef) { tokens.Add(_T("L1 과열")); overheat = true; }
+    if (t2 > g_config.HTempRef) { tokens.Add(_T("L2 과열")); overheat = true; }
+    if (t3 > g_config.HTempRef) { tokens.Add(_T("L3 과열")); overheat = true; }
 
     // 급상승
-    if (tr1 > TmpHRiseRef) { tokens.Add(_T("L1 급상승")); riseFast = true; }
-    if (tr2 > TmpHRiseRef) { tokens.Add(_T("L2 급상승")); riseFast = true; }
-    if (tr3 > TmpHRiseRef) { tokens.Add(_T("L3 급상승")); riseFast = true; }
+    if (tr1 > g_config.TmpHRiseRef) { tokens.Add(_T("L1 급상승")); riseFast = true; }
+    if (tr2 > g_config.TmpHRiseRef) { tokens.Add(_T("L2 급상승")); riseFast = true; }
+    if (tr3 > g_config.TmpHRiseRef) { tokens.Add(_T("L3 급상승")); riseFast = true; }
 
     if (overheat || riseFast) {
         tokens.Add(_T("과열"));  // 요약 상태

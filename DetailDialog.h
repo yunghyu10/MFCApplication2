@@ -15,7 +15,8 @@
 #include <afxdb.h>   // CDatabase, CRecordset, CDBException
 #include <afxwin.h>
 #include <Windows.h>
-//#include "MFCApplication2.h"
+#include "ConfigGlobals.h"
+#include "ConfigUtils.h"
 
 #define IDC_SUBTITLE30 1080
 
