@@ -1,0 +1,26 @@
+# Visual Studio IDE
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build 폴더
+Debug/
+Release/
+x64/
+[Xx]64/
+[Bb]uild/
+*.ipch
+*.pdb
+*.obj
+*.log
+
+# VC Browse & Cache
+**/Browse.VC.db
+**/ipch/
+
+# SQLite DB 파일
+PanelData.db
+PanelData.db-shm
+PanelData.db-wal
